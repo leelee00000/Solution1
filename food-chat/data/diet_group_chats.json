@@ -1,0 +1,589 @@
+{
+  "meta": {
+    "name": "diet_group_chats",
+    "title": "不健康饮食行为·群聊场景数据集",
+    "version": "1.3.0",
+    "language": "zh-CN",
+    "source_behavior_dataset": "assets/data/diet_behavior_dialogues.json",
+    "character_dataset": "assets/data/diet_character_cards.json",
+    "text_dataset": "assets/data/diet_text_assets.json",
+    "group_count": 6,
+    "size_rule": "G00 为 3 人教学群；G01-G05 每群 3-5 人；每个角色归属一个主群聊",
+    "difficulty_model": {
+      "personality_weights": {
+        "p01": 1,
+        "p02": 2,
+        "p03": 3
+      },
+      "size_bonus": {
+        "3": 0,
+        "4": 1,
+        "5": 2
+      },
+      "formula": "difficulty_score = p01数量×1 + p02数量×2 + p03数量×3 + 人数修正",
+      "level_bands": [
+        {
+          "score_min": 0,
+          "score_max": 4,
+          "level": 0,
+          "label": "教学"
+        },
+        {
+          "score_min": 5,
+          "score_max": 6,
+          "level": 1,
+          "label": "入门"
+        },
+        {
+          "score_min": 7,
+          "score_max": 7,
+          "level": 2,
+          "label": "轻松"
+        },
+        {
+          "score_min": 8,
+          "score_max": 9,
+          "level": 3,
+          "label": "中等"
+        },
+        {
+          "score_min": 10,
+          "score_max": 12,
+          "level": 4,
+          "label": "困难"
+        },
+        {
+          "score_min": 13,
+          "score_max": 99,
+          "level": 5,
+          "label": "极难"
+        }
+      ],
+      "note": "性格权重为主，人数修正为辅；p03 倔强难劝权重最高，人数越多协作成本越高。G00 为难度 0 的教学关，G01-G05 按 difficulty 1→5 递增排列。"
+    },
+    "tutorial_group": {
+      "group_id": "G00",
+      "level": 0,
+      "label": "教学",
+      "note": "G00 不计入标准 1-5 难度阶梯；用于教学线索识别、卡牌组合与 r01-r04 策略消耗。"
+    },
+    "group_types": {
+      "家庭群": "亲属关系为主，辈分和家庭角色影响发言顺序",
+      "同学群": "同龄同校，梗多、起哄多，健康建议容易被玩笑化",
+      "同事群": "共享工作场景，吐槽多、信息交换快，适合午休与加班时段",
+      "相似人群群": "因相同作息或行为聚集，容易互相合理化不良习惯",
+      "健康兴趣群": "主动讨论健康，但信息来源混杂，容易互相带偏"
+    },
+    "interaction_rules": {
+      "multi_character": "群聊支持多角色同场，助手一次发言可被多人接话",
+      "cross_info": "群体信息可通过转述、吐槽、@人、晒图解锁，不要求当事人先开口",
+      "trust_note": "同一句话在不同角色身上结算时，各自套用自己的信任乘数"
+    },
+    "field_notes": {
+      "members[].role": "群内角色定位",
+      "members[].relation": "与其他成员的关系或背景",
+      "group_dynamic": "群体互动氛围与改变阻力来源",
+      "issue_focus": "群内涉及的问题点，关联行为数据集 ID",
+      "cross_info_hooks": "信息交叉获取的具体钩子",
+      "assistant_entry": "助手/客服进入群聊的方式",
+      "difficulty": "群聊难度：G00 为 0（教学），G01-G05 为 1-5，按数组顺序递增",
+      "difficulty_score": "按难度模型计算的总分",
+      "difficulty_breakdown": "性格数量、性格得分、人数修正与总分",
+      "difficulty_note": "该难度成立的互动原因",
+      "text_arc_days": "该群在文本资产中配置的逐日场景天数",
+      "text_arc_note": "该群六日剧情的节奏说明",
+      "text_focus_character_ids": "六日文本集中推进的核心目标角色",
+      "text_focus_behavior_ids": "六日文本集中推进的行为问题；issue_focus 是群聊完整问题池，范围更大",
+      "text_focus_note": "六日剧情的目标分配说明"
+    },
+    "text_arc_rule": "G00 与 G01-G05 的文本资产均为每组 6 天、每天 1 个场景；第 4-6 天会再次访问前三天出现过的核心问题，并补齐跨日线索。"
+  },
+  "groups": [
+    {
+      "id": "G00",
+      "name": "老陈家·新手教学",
+      "type": "家庭群",
+      "difficulty": 0,
+      "difficulty_label": "教学",
+      "difficulty_score": 4,
+      "difficulty_breakdown": {
+        "personality_counts": {
+          "p01": 2,
+          "p02": 1,
+          "p03": 0
+        },
+        "personality_points": 4,
+        "size_bonus": 0,
+        "total": 4
+      },
+      "difficulty_note": "3 人小家庭，2 名听劝 + 1 名怀疑；作为教学关不计入 1-5 难度阶梯。",
+      "active_time": "教学关卡按 DAY 1-6 推进，午晚饭点触发",
+      "member_count": 3,
+      "members": [
+        {
+          "character_id": "C21",
+          "role": "老爸",
+          "relation": "陈爸，食堂常客，认定汤炖久了营养都在汤里"
+        },
+        {
+          "character_id": "C22",
+          "role": "老妈",
+          "relation": "陈妈，家里掌勺，怕麻烦，习惯一锅煮"
+        },
+        {
+          "character_id": "C23",
+          "role": "女儿",
+          "relation": "小陈，早八学生，用果汁代替水果"
+        }
+      ],
+      "scene": "三人家庭群。女儿把助手拉进来给全家看饮食，每天一张餐图、几句家常，线索都藏在对话里。",
+      "group_dynamic": "老爸爱讲道理、老妈讲省事、女儿讲方便；三人会互相拆台但不记仇，适合学习线索识别、卡牌组合和 r01-r04 策略。",
+      "typical_topics": [
+        "食堂排骨汤",
+        "白粥咸菜",
+        "100%果汁",
+        "清蒸鱼",
+        "水果怎么带"
+      ],
+      "issue_focus": [
+        "D01",
+        "D02",
+        "D03",
+        "D04"
+      ],
+      "cross_info_hooks": [
+        "老爸晒排骨汤，老妈问肉吃没吃，女儿吐槽塞牙，同时暴露“重汤轻料”和“肉柴”的现实限制。",
+        "老妈晒白粥咸菜，老爸反问咸菜咸不咸，女儿提冰箱里的鱼，串起 D01 与 D04。",
+        "女儿晒橙汁说水果任务完成，老爸提家里橙子，老妈说留了橙子，串起 D03 与 D02。"
+      ],
+      "chat_style": "家常短句，语音和文字混用；餐图先行，观点藏在追问、解释和互相拆台里。",
+      "assistant_entry": "女儿以“帮全家看体检报告和饮食”为由把助手拉进群，老爸老妈把它当客服考问。",
+      "text_arc_days": 6,
+      "text_arc_note": "教学群按 DAY 1-6 逐日推进，DAY 4-6 复访前三天的问题，用跨日线索合成新卡。",
+      "text_focus_character_ids": [
+        "C21",
+        "C22",
+        "C23"
+      ],
+      "text_focus_behavior_ids": [
+        "D01",
+        "D04",
+        "D03",
+        "D02"
+      ],
+      "text_focus_note": "教学群六天分别复访汤、粥咸菜、果汁三个问题，每个目标出现两次，DAY 4-6 用跨日线索合成新卡。"
+    },
+    {
+      "id": "G01",
+      "name": "下课干饭小分队",
+      "type": "同学群",
+      "difficulty": 1,
+      "difficulty_label": "入门",
+      "difficulty_score": 5,
+      "difficulty_breakdown": {
+        "personality_counts": {
+          "p01": 4,
+          "p02": 0,
+          "p03": 0
+        },
+        "personality_points": 4,
+        "size_bonus": 1,
+        "total": 5
+      },
+      "difficulty_note": "全员听劝直爽，没有硬阻力；4 人规模只增加逐个跟进的成本，是最适合新手的第一关。",
+      "active_time": "课间与饭点，22:00 后夜宵时段二次活跃",
+      "member_count": 4,
+      "members": [
+        {
+          "character_id": "C02",
+          "role": "奶茶拼单发起人",
+          "relation": "同校大二学生，宿舍拼单永远第一个回"
+        },
+        {
+          "character_id": "C08",
+          "role": "食堂冲锋手",
+          "relation": "同校大一学生，下课第一个冲食堂"
+        },
+        {
+          "character_id": "C10",
+          "role": "夜宵局主理人",
+          "relation": "同校大四学生，宿舍夜宵局的组织者"
+        },
+        {
+          "character_id": "C18",
+          "role": "聚餐气氛组",
+          "relation": "同校大三学生，社团聚餐的活跃分子"
+        }
+      ],
+      "scene": "课间和饭点最活跃的四人同学群，拼单链接、食堂照片和表情包刷屏。",
+      "group_dynamic": "C02 和 C10 负责组局，C08 负责冲锋，C18 负责社交。互相起哄，健康建议容易被当玩笑，但有人认真时其他人也会跟着听。",
+      "typical_topics": [
+        "奶茶拼单",
+        "食堂哪个窗口好吃",
+        "宿舍夜宵",
+        "社团聚餐",
+        "体检和体测"
+      ],
+      "issue_focus": [
+        "D02",
+        "D08",
+        "D10",
+        "D12",
+        "D13",
+        "D18"
+      ],
+      "cross_info_hooks": [
+        "C02 发起奶茶拼单，C10 顺手加炸鸡，同时带出 D02 与 D10。",
+        "C08 说自己五分钟吃完要赶视频，C18 说聚餐也总被催快，可合并讨论 D08 与 D12。",
+        "C10 晒出飘红体检单，C18 吐槽聚餐被劝酒，C02 提议“用奶茶代酒”，引出 D18，且错误替代方案可被纠正。"
+      ],
+      "chat_style": "短句、接龙、表情包轰炸，爱@人；拼单链接和食堂照片刷屏。",
+      "assistant_entry": "C02 为拼单凑人数，把助手拉进群当“营养顾问”，同学们当玩笑看。",
+      "text_arc_days": 6,
+      "text_arc_note": "标准群按 DAY 1-6 推进：DAY 1-3 暴露问题，DAY 4-6 让同一问题在现实条件中复发，并补齐跨日线索。",
+      "text_focus_character_ids": [
+        "C02",
+        "C10",
+        "C18"
+      ],
+      "text_focus_behavior_ids": [
+        "D02",
+        "D10",
+        "D18"
+      ],
+      "text_focus_note": "六天集中推进奶茶、炸鸡/空气炸锅、酒局三个目标；C08 负责饭速和下饭剧的交叉信息。"
+    },
+    {
+      "id": "G02",
+      "name": "工位干饭人",
+      "type": "同事群",
+      "difficulty": 2,
+      "difficulty_label": "轻松",
+      "difficulty_score": 7,
+      "difficulty_breakdown": {
+        "personality_counts": {
+          "p01": 2,
+          "p02": 2,
+          "p03": 0
+        },
+        "personality_points": 6,
+        "size_bonus": 1,
+        "total": 7
+      },
+      "difficulty_note": "2 名听劝 + 2 名怀疑，有阻力但可通过数据和同事示范逐个说服；人数 4 人，协作成本中等。",
+      "active_time": "工作日 11:30-13:30 与加班后 21:00 以后",
+      "member_count": 4,
+      "members": [
+        {
+          "character_id": "C03",
+          "role": "省钱外卖派",
+          "relation": "同部门同事，独居，擅长找满减"
+        },
+        {
+          "character_id": "C05",
+          "role": "早八咖啡党",
+          "relation": "同部门同事，工位常备冰美式"
+        },
+        {
+          "character_id": "C06",
+          "role": "加班吐槽担当",
+          "relation": "同项目组同事，深夜群里最活跃"
+        },
+        {
+          "character_id": "C12",
+          "role": "下饭剧十级学者",
+          "relation": "同楼层同事，午休必须有电子榨菜"
+        }
+      ],
+      "scene": "工作日午休最活跃的同事群，下午聊晚饭，加班后深夜吐槽。",
+      "group_dynamic": "大家互相倒苦水：C06 和 C12 是吐槽担当，C05 行动力强但忘性大，C03 常潜水求省事方案。集体氛围让“大家都这样”成为改变阻力。",
+      "typical_topics": [
+        "午饭点什么外卖",
+        "咖啡续命",
+        "加班夜宵",
+        "午休追剧",
+        "体检报告"
+      ],
+      "issue_focus": [
+        "D03",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D12",
+        "D14"
+      ],
+      "cross_info_hooks": [
+        "C05 说一天没喝水，C03 接“我也是”，C06 说忙起来连饭都不吃，把 D14、D05 串起来。",
+        "C12 午休只有二十分钟，C05 说自己早饭也没吃，可同时讨论 D12、D08 与 D05。",
+        "C06 深夜晒甜品，C12 用下饭剧共情、C03 分享独居外卖，D06 更容易被打开。"
+      ],
+      "chat_style": "打工人黑话与自嘲，午休晒外卖、深夜晒加班；抱怨多、互相拆台。",
+      "assistant_entry": "C05 把助手拉进群，说是公司发的“健康福利客服”，同事顺手用来参谋午饭。",
+      "text_arc_days": 6,
+      "text_arc_note": "标准群按 DAY 1-6 推进：DAY 1-3 暴露问题，DAY 4-6 让同一问题在现实条件中复发，并补齐跨日线索。",
+      "text_focus_character_ids": [
+        "C05",
+        "C12",
+        "C06"
+      ],
+      "text_focus_behavior_ids": [
+        "D05",
+        "D14",
+        "D12",
+        "D08",
+        "D06",
+        "D07"
+      ],
+      "text_focus_note": "六天集中推进早餐、屏幕进食、情绪化夜宵三个目标；C03 负责独居和买菜的交叉信息。"
+    },
+    {
+      "id": "G03",
+      "name": "凌晨饭搭子",
+      "type": "相似人群群",
+      "difficulty": 3,
+      "difficulty_label": "中等",
+      "difficulty_score": 8,
+      "difficulty_breakdown": {
+        "personality_counts": {
+          "p01": 0,
+          "p02": 1,
+          "p03": 2
+        },
+        "personality_points": 8,
+        "size_bonus": 0,
+        "total": 8
+      },
+      "difficulty_note": "3 人虽少，但 2 名倔强 + 1 名怀疑、没有内应；深夜情绪和互相合理化会放大阻力。",
+      "active_time": "凌晨 00:00-03:00",
+      "member_count": 3,
+      "members": [
+        {
+          "character_id": "C07",
+          "role": "夜班老兵",
+          "relation": "夜班十年，凌晨那顿当午饭"
+        },
+        {
+          "character_id": "C11",
+          "role": "饭局常客",
+          "relation": "一周五天应酬，凌晨常来加一顿"
+        },
+        {
+          "character_id": "C15",
+          "role": "凌晨还在跑单",
+          "relation": "网约车司机，和两人在同一家凌晨小店混熟"
+        }
+      ],
+      "scene": "凌晨最活跃的三人小群，白天几乎没人说话。",
+      "group_dynamic": "三人互相把深夜进食合理化：一个说夜班没办法，一个说应酬推不掉，一个说在路上只能凑合。谁先松口，另外两个会起哄。",
+      "typical_topics": [
+        "凌晨吃什么",
+        "哪家夜宵还开着",
+        "酒局逃不掉",
+        "车上怎么吃饭",
+        "胃不舒服"
+      ],
+      "issue_focus": [
+        "D07",
+        "D11",
+        "D14",
+        "D15",
+        "D18"
+      ],
+      "cross_info_hooks": [
+        "C07 发凌晨盒饭，C11 说刚散酒局，C15 说还在车上啃面包，三条深夜进食线同屏，可同时触发 D07、D18、D15。",
+        "C15 说不敢多喝水，C07 说夜班也这样，引出 D14。",
+        "C11 体检指标异常还嘴硬，C07 和 C15 表面起哄，私下开始问助手，可作为撬动全群信任的突破口。"
+      ],
+      "chat_style": "凌晨语音、路边摊照片、互相调侃；句子短，情绪直接。",
+      "assistant_entry": "C15 凌晨胃不舒服，在群里@助手问“客服在不在”，另外两人带着看热闹的心态围观。",
+      "text_arc_days": 6,
+      "text_arc_note": "标准群按 DAY 1-6 推进：DAY 1-3 暴露问题，DAY 4-6 让同一问题在现实条件中复发，并补齐跨日线索。",
+      "text_focus_character_ids": [
+        "C15",
+        "C07",
+        "C11"
+      ],
+      "text_focus_behavior_ids": [
+        "D15",
+        "D14",
+        "D07",
+        "D18",
+        "D11"
+      ],
+      "text_focus_note": "六天集中推进司机饮食、夜班餐次、应酬酒三个目标；三人互为现实见证。"
+    },
+    {
+      "id": "G04",
+      "name": "今天也要健康",
+      "type": "健康兴趣群",
+      "difficulty": 4,
+      "difficulty_label": "困难",
+      "difficulty_score": 10,
+      "difficulty_breakdown": {
+        "personality_counts": {
+          "p01": 1,
+          "p02": 1,
+          "p03": 2
+        },
+        "personality_points": 9,
+        "size_bonus": 1,
+        "total": 10
+      },
+      "difficulty_note": "2 名倔强 + 1 名怀疑 + 1 名听劝；有可争取的盟友，但错误信息在群内互相强化，需要先拆认知再谈改变。",
+      "active_time": "白天不定时，晚间打卡集中",
+      "member_count": 4,
+      "members": [
+        {
+          "character_id": "C09",
+          "role": "减脂打卡狂",
+          "relation": "群里打卡最勤，戒主食的极端派"
+        },
+        {
+          "character_id": "C13",
+          "role": "求哄娃零食的妈",
+          "relation": "职场妈妈，进群找儿童零食替代方案"
+        },
+        {
+          "character_id": "C16",
+          "role": "0糖成分党",
+          "relation": "白领，买零食只看0糖0脂大字"
+        },
+        {
+          "character_id": "C20",
+          "role": "养生文章转发机",
+          "relation": "退休长辈，每天转发养生号文章"
+        }
+      ],
+      "scene": "白天活跃的健康交流群，打卡图、转发文章、链接和求推荐交替出现。",
+      "group_dynamic": "四个人对“健康”理解各不相同：C09 打卡最勤，C16 爱纠概念，C20 爱转养生文，C13 夹在中间求带娃妙招。错误信息容易互相强化，也容易被同一组证据一起拆解。",
+      "typical_topics": [
+        "减脂打卡",
+        "0糖零食",
+        "骨头汤补钙",
+        "孩子零食怎么选",
+        "养生文章真假"
+      ],
+      "issue_focus": [
+        "D02",
+        "D04",
+        "D09",
+        "D13",
+        "D16",
+        "D20"
+      ],
+      "cross_info_hooks": [
+        "C09 晒“只吃水煮菜”打卡，C16 立刻转发0糖零食链接，错误认知互相强化，可用同一组证据同时纠正 D09 与 D16。",
+        "C20 转“骨头汤补钙”文章，C13 问能不能给孩子喝，把 D20 与 D13 串起来。",
+        "C13 求儿童零食推荐，C16 推0糖饼干、C09 说“别吃就瘦”，三种错误建议同屏，适合群聊逐条拆解。"
+      ],
+      "chat_style": "打卡图、转发文章、链接和“姐妹听我说”混在一起，语气热情但信息鱼龙混杂。",
+      "assistant_entry": "C13 为找儿童健康零食把助手拉进群，群里立刻开始转发各种养生文章“考考你”。",
+      "text_arc_days": 6,
+      "text_arc_note": "标准群按 DAY 1-6 推进：DAY 1-3 暴露问题，DAY 4-6 让同一问题在现实条件中复发，并补齐跨日线索。",
+      "text_focus_character_ids": [
+        "C13",
+        "C09",
+        "C20"
+      ],
+      "text_focus_behavior_ids": [
+        "D13",
+        "D02",
+        "D09",
+        "D16",
+        "D20",
+        "D04"
+      ],
+      "text_focus_note": "六天集中推进儿童零食、极端节食、养生信息三个目标；C16 的0糖标签作为交叉信息反复出现。"
+    },
+    {
+      "id": "G05",
+      "name": "老张家一家人",
+      "type": "家庭群",
+      "difficulty": 5,
+      "difficulty_label": "极难",
+      "difficulty_score": 14,
+      "difficulty_breakdown": {
+        "personality_counts": {
+          "p01": 0,
+          "p02": 3,
+          "p03": 2
+        },
+        "personality_points": 12,
+        "size_bonus": 2,
+        "total": 14
+      },
+      "difficulty_note": "5 人大家庭，2 名倔强 + 3 名怀疑，无听劝内应；长辈互相壮胆、辈分压制，是难度最高的一关。",
+      "active_time": "晚饭后 19:00-21:00",
+      "member_count": 5,
+      "members": [
+        {
+          "character_id": "C01",
+          "role": "爷爷",
+          "relation": "张叔，家中大家长，重口味和饮酒的带头人"
+        },
+        {
+          "character_id": "C14",
+          "role": "奶奶",
+          "relation": "刘奶奶，张叔的老伴，怕起夜所以少喝水"
+        },
+        {
+          "character_id": "C19",
+          "role": "姑奶奶",
+          "relation": "张叔的姐姐，节俭，常来弟弟家吃饭"
+        },
+        {
+          "character_id": "C04",
+          "role": "儿媳",
+          "relation": "一家之煮，全家三餐掌勺人"
+        },
+        {
+          "character_id": "C17",
+          "role": "女儿",
+          "relation": "追着喂饭的妈，带娃住在附近"
+        }
+      ],
+      "scene": "晚饭后的家庭群。长辈爱发语音，晚辈用文字回；周末会讨论一大家子吃什么。",
+      "group_dynamic": "长辈主导话题，晚辈不好直接顶嘴。谁提健康，张叔先反驳，刘奶奶帮腔，姑奶奶翻旧账，儿媳负责打圆场，女儿夹在中间。",
+      "typical_topics": [
+        "今天吃什么",
+        "谁又买咸菜了",
+        "血压和体检",
+        "孩子不好好吃饭",
+        "剩菜怎么处理"
+      ],
+      "issue_focus": [
+        "D01",
+        "D04",
+        "D10",
+        "D11",
+        "D13",
+        "D14",
+        "D17",
+        "D18",
+        "D19"
+      ],
+      "cross_info_hooks": [
+        "C04 晒晚饭照片，C19 嫌菜太少、C01 嫌不够咸，可同时触发 D19 与 D01。",
+        "C14 说夜里老起夜所以白天不敢喝水，C04 接话“妈您一天都没喝几口”，引出 D14。",
+        "C17 吐槽孩子只吃白米饭，C04 说自己家顿顿白米白面，把 D17 与 D04 串在一起。",
+        "C01 体检血压偏高还嘴硬，C19 说“我吃一辈子剩菜也没事”，两位长辈互相壮胆，信任度更难提升。"
+      ],
+      "chat_style": "长辈爱发语音和长段叮嘱，晚辈文字简短回应；称呼多、表情包偏喜庆。",
+      "assistant_entry": "C17 以“帮全家看体检报告和饮食”为由把助手拉进群，长辈对“客服”身份半信半疑。",
+      "text_arc_days": 6,
+      "text_arc_note": "标准群按 DAY 1-6 推进：DAY 1-3 暴露问题，DAY 4-6 让同一问题在现实条件中复发，并补齐跨日线索。",
+      "text_focus_character_ids": [
+        "C01",
+        "C19",
+        "C14"
+      ],
+      "text_focus_behavior_ids": [
+        "D01",
+        "D19",
+        "D14"
+      ],
+      "text_focus_note": "六天集中推进减盐、剩菜、饮水三个目标；C04 和 C17 负责做饭、带娃和家庭协作的交叉信息。"
+    }
+  ]
+}

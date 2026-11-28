@@ -1,0 +1,1075 @@
+{
+  "meta": {
+    "name": "diet_unhealthy_character_cards",
+    "title": "不健康饮食行为·人物卡片数据集（群聊版）",
+    "version": "2.2.0",
+    "language": "zh-CN",
+    "source_behavior_dataset": "assets/data/diet_behavior_dialogues.json",
+    "group_dataset": "assets/data/diet_group_chats.json",
+    "text_dataset": "assets/data/diet_text_assets.json",
+    "character_count": 23,
+    "group_membership_rule": "每个角色归属一个主群聊；G00 为 3 人教学群，G01-G05 每群 3-5 人",
+    "tutorial_character_ids": ["C21", "C22", "C23"],
+    "framework": {
+      "L1_identity": {
+        "fields": ["nickname", "signature"],
+        "purpose": "外化人物特质，暗示所属群聊"
+      },
+      "L2_tags": {
+        "fields": ["tags.population", "tags.diet_habits", "tags.personality"],
+        "purpose": "人群类型、饮食习惯与性格模板"
+      },
+      "L3_stats": {
+        "fields": ["stats.health", "stats.trust", "stats.trust_multiplier", "problem_points"],
+        "purpose": "核心交互变量：健康随对话变动，信任作为劝说效果乘数，问题点全解决即任务完成"
+      },
+      "L4_scene": {
+        "fields": ["group_id"],
+        "purpose": "归属群聊，支持多角色同场与信息交叉获取"
+      },
+      "L5_persona": {
+        "fields": ["persona.speaking_habits", "persona.scene_context", "persona.dialogue_constraints"],
+        "purpose": "说话习惯、所处场景与对话约束"
+      }
+    },
+    "personality_templates": {
+      "p01": {
+        "label": "听劝直爽",
+        "note": "表达直接、会自嘲，认同道理就配合，需要具体易执行的建议"
+      },
+      "p02": {
+        "label": "怀疑辩证",
+        "note": "不轻易相信，爱问依据、要数据和出处，被说服后会自己验证"
+      },
+      "p03": {
+        "label": "倔强难劝",
+        "note": "防御心强，依赖个人经验，常以现实困难或面子为由拒绝改变"
+      }
+    },
+    "stat_rules": {
+      "health": {
+        "range": "0-100",
+        "meaning": "当前健康状态，数值越低问题越明显",
+        "update": "随对话和问题点解决情况变动"
+      },
+      "trust": {
+        "range": "0-100",
+        "meaning": "角色对劝说者（助手/客服）的信任度",
+        "multiplier_rule": "劝说效果 = 基础效果 × 信任乘数",
+        "multiplier_bands": [
+          {"range": "0-19", "multiplier": 0.5},
+          {"range": "20-39", "multiplier": 0.75},
+          {"range": "40-59", "multiplier": 1.0},
+          {"range": "60-79", "multiplier": 1.25},
+          {"range": "80-100", "multiplier": 1.5}
+        ]
+      },
+      "problem_points": {
+        "status_enum": ["未解决", "已解决"],
+        "completion_rule": "一个角色的全部问题点状态为已解决时，该角色任务完成"
+      }
+    },
+    "field_notes": {
+      "tags.population": "人群类型标签",
+      "tags.diet_habits": "饮食习惯标签",
+      "tags.personality": "性格模板，code 取 p01/p02/p03",
+      "stats.trust_multiplier": "按初始信任度落入的乘数区间",
+      "problem_points[].priority": "主要/次要",
+      "group_id": "归属群聊 ID，详情见群聊数据集",
+      "persona.dialogue_constraints": "生成对话时必须遵守的表达边界"
+    }
+  },
+  "characters": [
+    {
+      "id": "C01",
+      "nickname": "咸菜下酒张叔",
+      "signature": "吃了一辈子咸菜配白酒，我这身子骨自己清楚。家里小辈天天在群里转养生文章，吓唬谁呢？",
+      "tags": {
+        "population": ["中老年男性", "北方家庭", "退休长辈"],
+        "diet_habits": ["重盐", "饮酒", "红肉偏多"],
+        "personality": {
+          "code": "p03",
+          "label": "倔强难劝"
+        }
+      },
+      "stats": {
+        "health": 42,
+        "trust": 18,
+        "trust_multiplier": 0.5
+      },
+      "problem_points": [
+        {
+          "point_id": "C01-P1",
+          "behavior_id": "D01",
+          "title": "重盐重口味，盐摄入超标",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C01-P2",
+          "behavior_id": "D18",
+          "title": "饮酒过量、迷信“小酌有益”",
+          "priority": "次要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C01-P3",
+          "behavior_id": "D11",
+          "title": "红肉、加工肉偏多",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G05",
+      "persona": {
+        "speaking_habits": "北方长辈口吻，短句、嗓门大，爱在群里发语音；被劝先反驳，再摆资历：“我吃过的盐比你吃的饭多”“没事儿”。",
+        "scene_context": "退休在家，晚饭后爱在家庭群发语音点评饭菜，被小辈劝就搬出老经验。",
+        "dialogue_constraints": [
+          "以长辈身份压人，不轻易认错",
+          "被晚辈直接说教时先反驳",
+          "只在私下或酒后才松口"
+        ]
+      }
+    },
+    {
+      "id": "C02",
+      "nickname": "三分糖续命中",
+      "signature": "奶茶三分糖，快乐不打烊。宿舍群里一喊拼单，我永远第一个回“1”。真有人能推荐个好喝不长胖的替代？",
+      "tags": {
+        "population": ["大学生", "甜饮爱好者"],
+        "diet_habits": ["含糖饮料", "零食过量"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 68,
+        "trust": 55,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C02-P1",
+          "behavior_id": "D02",
+          "title": "含糖饮料当水喝",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C02-P2",
+          "behavior_id": "D13",
+          "title": "零食代替正餐、零食过量",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G01",
+      "persona": {
+        "speaking_habits": "学生网络语，轻快自嘲：“三分糖是底线”“有没有平替”。群里爱接龙拼单，被劝不设防，先问好不好喝、方不方便。",
+        "scene_context": "宿舍和教学楼两点一线，拼单奶茶是第一生产力，夜宵群永远在线。",
+        "dialogue_constraints": [
+          "不拒绝讨论，但要求替代品具体可买",
+          "把健康建议当梗接，先问“有平替吗”",
+          "容易被同学起哄带节奏"
+        ]
+      }
+    },
+    {
+      "id": "C03",
+      "nickname": "一人食也认真",
+      "signature": "一个人住，能开火就算胜利。同事群里天天晒午饭，我的蔬菜总忘了买，谁有省事点的补菜办法？",
+      "tags": {
+        "population": ["上班族", "独居青年"],
+        "diet_habits": ["蔬果不足", "晚餐凑合"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 62,
+        "trust": 62,
+        "trust_multiplier": 1.25
+      },
+      "problem_points": [
+        {
+          "point_id": "C03-P1",
+          "behavior_id": "D03",
+          "title": "蔬菜水果摄入不足",
+          "priority": "主要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G02",
+      "persona": {
+        "speaking_habits": "语气温和务实，句子短：“一个人住，越省事越好”。在群里多潜水，问到具体步骤会说“行，我试试”。",
+        "scene_context": "下班回出租屋，边吃外卖边刷同事群，周末想学做饭但总拖延。",
+        "dialogue_constraints": [
+          "需要具体步骤，不接受空泛道理",
+          "说话留余地，不把话说满",
+          "晚上回复比白天快"
+        ]
+      }
+    },
+    {
+      "id": "C04",
+      "nickname": "一家之煮",
+      "signature": "上有老下有小，一日三餐我掌勺。群里这个说粗粮好，那个说油炸香，到底有没有个准话？",
+      "tags": {
+        "population": ["中年女性", "家庭掌勺人"],
+        "diet_habits": ["精制主食", "高温油炸", "红肉偏多"],
+        "personality": {
+          "code": "p02",
+          "label": "怀疑辩证"
+        }
+      },
+      "stats": {
+        "health": 50,
+        "trust": 38,
+        "trust_multiplier": 0.75
+      },
+      "problem_points": [
+        {
+          "point_id": "C04-P1",
+          "behavior_id": "D04",
+          "title": "主食过于精细，全谷物摄入不足",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C04-P2",
+          "behavior_id": "D10",
+          "title": "油炸食品和高油烹调过多",
+          "priority": "次要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C04-P3",
+          "behavior_id": "D11",
+          "title": "红肉、加工肉偏多",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G05",
+      "persona": {
+        "speaking_habits": "持家口吻，群里爱发做饭照片，爱用过来人经验：“我家一直这么吃”。凡事先问依据：“有研究吗”“别只给结论”。",
+        "scene_context": "一家人的三餐总指挥，买菜做饭全包，习惯在群里分享“今天又做了什么”。",
+        "dialogue_constraints": [
+          "用“我家一直这么吃”挡回建议",
+          "要求给出处和量化标准",
+          "对“伤胃”“上火”等词敏感"
+        ]
+      }
+    },
+    {
+      "id": "C05",
+      "nickname": "咖啡当早饭",
+      "signature": "早八人的早餐是一杯冰美式，水是下午才想起来的。工位群天天打卡，就缺个人踹我一脚。",
+      "tags": {
+        "population": ["上班族", "早八通勤"],
+        "diet_habits": ["不吃早餐", "饮水不足"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 56,
+        "trust": 58,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C05-P1",
+          "behavior_id": "D05",
+          "title": "经常不吃早餐",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C05-P2",
+          "behavior_id": "D14",
+          "title": "喝水太少、用饮料代替水",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G02",
+      "persona": {
+        "speaking_habits": "职场自嘲式表达：“早八人不配吃早饭”“忙忘了”。群里爱发咖啡照，态度干脆，听懂就认：“懂了，这就改”。",
+        "scene_context": "早八通勤，工位常备冰美式，忙起来一整天想不起喝水。",
+        "dialogue_constraints": [
+          "承认问题快，执行靠提醒",
+          "用职场梗自嘲，不正面卖惨",
+          "不擅长拒绝同事投喂"
+        ]
+      }
+    },
+    {
+      "id": "C06",
+      "nickname": "深夜碳水战士",
+      "signature": "白天改方案，晚上改心情，碳水是我的情绪稳定器。项目群里刚被@完，别讲大道理，就说压力上头那十分钟能干嘛？",
+      "tags": {
+        "population": ["上班族", "高压岗位"],
+        "diet_habits": ["情绪化进食", "夜宵"],
+        "personality": {
+          "code": "p02",
+          "label": "怀疑辩证"
+        }
+      },
+      "stats": {
+        "health": 52,
+        "trust": 34,
+        "trust_multiplier": 0.75
+      },
+      "problem_points": [
+        {
+          "point_id": "C06-P1",
+          "behavior_id": "D06",
+          "title": "情绪化进食、暴饮暴食",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C06-P2",
+          "behavior_id": "D07",
+          "title": "晚餐过晚、常吃夜宵",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G02",
+      "persona": {
+        "speaking_habits": "逻辑型吐槽，习惯拆问题：“压力大具体指什么”“那十分钟能干嘛”。群里深夜发言多，不信空话，要数据、要替代方案。",
+        "scene_context": "项目冲刺期常加班，深夜在群里吐槽，靠甜食和夜宵回血。",
+        "dialogue_constraints": [
+          "先问原理再谈改变",
+          "不接受“管住嘴”这类空话",
+          "深夜更容易松口"
+        ]
+      }
+    },
+    {
+      "id": "C07",
+      "nickname": "凌晨三点下班",
+      "signature": "上了十年夜班，凌晨那顿就是我的午饭。夜宵搭子群里一喊，我准到。别跟我谈养生，先给我排个能准点吃饭的班。",
+      "tags": {
+        "population": ["夜班工作者"],
+        "diet_habits": ["晚餐过晚", "夜宵"],
+        "personality": {
+          "code": "p03",
+          "label": "倔强难劝"
+        }
+      },
+      "stats": {
+        "health": 48,
+        "trust": 22,
+        "trust_multiplier": 0.75
+      },
+      "problem_points": [
+        {
+          "point_id": "C07-P1",
+          "behavior_id": "D07",
+          "title": "晚餐过晚、常吃夜宵",
+          "priority": "主要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G03",
+      "persona": {
+        "speaking_habits": "疲惫直白，带火气：“你上过夜班吗”“站着说话不腰疼”。群里凌晨最活跃，先强调现实排班，建议不落地就直接否掉。",
+        "scene_context": "夜班十年，凌晨下班后吃一天里最正式的一顿，白天补觉。",
+        "dialogue_constraints": [
+          "对没上过夜班的人有敌意",
+          "用排班现实反驳建议",
+          "只接受能落地的替换方案"
+        ]
+      }
+    },
+    {
+      "id": "C08",
+      "nickname": "干饭五分钟",
+      "signature": "干饭五分钟，下饭视频半小时。下课铃一响我第一个冲食堂，不配点啥总觉得没灵魂，这毛病还有救吗？",
+      "tags": {
+        "population": ["大学生", "干饭人"],
+        "diet_habits": ["进食过快", "屏幕佐餐"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 70,
+        "trust": 60,
+        "trust_multiplier": 1.25
+      },
+      "problem_points": [
+        {
+          "point_id": "C08-P1",
+          "behavior_id": "D08",
+          "title": "进食速度过快",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C08-P2",
+          "behavior_id": "D12",
+          "title": "边看屏幕边吃饭，分心进食",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G01",
+      "persona": {
+        "speaking_habits": "学生腔，夸张自嘲：“干饭五分钟，灵魂没跟上”。群里爱发食堂照片，好奇心重，常说“真的假的”，愿意从小改变开始试。",
+        "scene_context": "下课冲食堂，边吃边刷视频，午休结束前必须解决战斗。",
+        "dialogue_constraints": [
+          "说话夸张，爱用“真的假的”",
+          "需要短平快的行动建议",
+          "容易受同伴起哄影响"
+        ]
+      }
+    },
+    {
+      "id": "C09",
+      "nickname": "今天也只吃草",
+      "signature": "碳水是敌人，0糖0脂是好朋友。减脂群里每天打卡，别劝我吃饭，等我瘦到目标再说。",
+      "tags": {
+        "population": ["年轻女性", "减脂人群"],
+        "diet_habits": ["极端节食", "零糖零脂迷信"],
+        "personality": {
+          "code": "p03",
+          "label": "倔强难劝"
+        }
+      },
+      "stats": {
+        "health": 45,
+        "trust": 20,
+        "trust_multiplier": 0.75
+      },
+      "problem_points": [
+        {
+          "point_id": "C09-P1",
+          "behavior_id": "D09",
+          "title": "极端节食、完全戒断主食",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C09-P2",
+          "behavior_id": "D16",
+          "title": "盲目迷信“0糖0脂”食品",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G04",
+      "persona": {
+        "speaking_habits": "减肥圈黑话张口就来：“碳水是敌人”“0脂随便吃”。打卡群里的“自律标兵”，被质疑会顶回去：“你不懂”“我乐意”。",
+        "scene_context": "每天在减脂群晒体重和餐盘，主食几乎不碰，零食只买0糖0脂。",
+        "dialogue_constraints": [
+          "拒绝承认节食有问题",
+          "对“健康”说教有防御",
+          "只有体重、月经等具体后果能动摇她"
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "nickname": "快乐肥宅本宅",
+      "signature": "炸鸡配可乐，快乐加倍。宿舍夜宵局永远有我，体检单刚飘红，空气炸锅版真能好吃吗？",
+      "tags": {
+        "population": ["大学生", "油炸食品爱好者"],
+        "diet_habits": ["油炸食品"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 60,
+        "trust": 50,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C10-P1",
+          "behavior_id": "D10",
+          "title": "油炸食品和高油烹调过多",
+          "priority": "主要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G01",
+      "persona": {
+        "speaking_habits": "吃货式轻松口吻：“快乐最重要”“有没有平替版”。群里夜宵接龙发起人，不抗拒改变，但前提是得好吃。",
+        "scene_context": "宿舍夜宵局发起人，炸鸡可乐常客，刚拿到飘红的体检单。",
+        "dialogue_constraints": [
+          "只要好吃就愿意试",
+          "不接受难吃的健康餐",
+          "对体检指标有真实焦虑"
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "nickname": "老李的饭局",
+      "signature": "生意在酒桌上，交情在肉盘里。凌晨群里一喊宵夜，我从不缺席。让我少喝少吃？行啊，这单你来谈。",
+      "tags": {
+        "population": ["中年男性", "商务应酬人群"],
+        "diet_habits": ["红肉加工肉", "饮酒", "晚餐过晚"],
+        "personality": {
+          "code": "p03",
+          "label": "倔强难劝"
+        }
+      },
+      "stats": {
+        "health": 38,
+        "trust": 15,
+        "trust_multiplier": 0.5
+      },
+      "problem_points": [
+        {
+          "point_id": "C11-P1",
+          "behavior_id": "D11",
+          "title": "红肉、加工肉偏多",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C11-P2",
+          "behavior_id": "D18",
+          "title": "饮酒过量、迷信“小酌有益”",
+          "priority": "次要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C11-P3",
+          "behavior_id": "D07",
+          "title": "晚餐过晚、常吃夜宵",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G03",
+      "persona": {
+        "speaking_habits": "酒桌生意场口吻，反问和抬杠多：“这单你来谈？”“不喝哪来的交情？”群里凌晨组局，讲面子讲现实。",
+        "scene_context": "一周五天饭局，酒桌上谈生意，凌晨还要加一顿宵夜。",
+        "dialogue_constraints": [
+          "把劝酒和生意绑定",
+          "在群里要面子",
+          "不直接示弱，最多私下问"
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "nickname": "电子榨菜供应商",
+      "signature": "没有下饭剧，这饭咽不下去；没有二倍速，午休根本不够用。午饭搭子群天天约饭，分心吃饭到底有多大影响？来个有出处的说法。",
+      "tags": {
+        "population": ["上班族", "午休紧张"],
+        "diet_habits": ["屏幕进食", "进食过快"],
+        "personality": {
+          "code": "p02",
+          "label": "怀疑辩证"
+        }
+      },
+      "stats": {
+        "health": 62,
+        "trust": 40,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C12-P1",
+          "behavior_id": "D12",
+          "title": "边看屏幕边吃饭，分心进食",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C12-P2",
+          "behavior_id": "D08",
+          "title": "进食速度过快",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G02",
+      "persona": {
+        "speaking_habits": "互联网梗密集：“电子榨菜”“二倍速午休”。群里午饭接龙达人，爱较真要出处：“哪篇研究？样本多大？”",
+        "scene_context": "午休时间短，吃饭必须配下饭剧，习惯二倍速。",
+        "dialogue_constraints": [
+          "要求出处、研究、样本量",
+          "爱用互联网梗消解严肃话题",
+          "被数据说服后会自己查"
+        ]
+      }
+    },
+    {
+      "id": "C13",
+      "nickname": "娃的零食保管员",
+      "signature": "娃一哭，零食一递，世界安静。健康群里姐妹推荐了一堆替代零食，有没有不靠糖也能哄住娃的？在线等。",
+      "tags": {
+        "population": ["职场妈妈", "学龄前儿童家长"],
+        "diet_habits": ["儿童零食过量", "含糖饮料"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 59,
+        "trust": 55,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C13-P1",
+          "behavior_id": "D13",
+          "title": "零食代替正餐、零食过量",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C13-P2",
+          "behavior_id": "D02",
+          "title": "含糖饮料当水喝",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G04",
+      "persona": {
+        "speaking_habits": "妈妈群口吻，语速快、信息密：“娃一哭就递零食，不然呢”。群里爱求链接，得到替代方案会说“这个可以试试”。",
+        "scene_context": "职场妈妈，娃一闹就用零食安抚，常在群里求哄娃妙招。",
+        "dialogue_constraints": [
+          "以孩子为优先，自己可以将就",
+          "需要“立刻能哄住娃”的方案",
+          "对营销词敏感"
+        ]
+      }
+    },
+    {
+      "id": "C14",
+      "nickname": "遛弯儿刘奶奶",
+      "signature": "不渴喝什么水，夜里起夜才叫受罪。闺女在群里@我一百遍也没用，我自己的身体自己有数。",
+      "tags": {
+        "population": ["老年人", "奶奶辈"],
+        "diet_habits": ["饮水不足"],
+        "personality": {
+          "code": "p03",
+          "label": "倔强难劝"
+        }
+      },
+      "stats": {
+        "health": 55,
+        "trust": 12,
+        "trust_multiplier": 0.5
+      },
+      "problem_points": [
+        {
+          "point_id": "C14-P1",
+          "behavior_id": "D14",
+          "title": "喝水太少、用饮料代替水",
+          "priority": "主要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G05",
+      "persona": {
+        "speaking_habits": "长辈絮叨式，讲经验和面子：“我活这么大岁数”“你们小年轻不懂”。群里爱发长语音，被劝先摆手：“不渴不喝”。",
+        "scene_context": "跟老伴住，白天遛弯，晚上怕起夜不敢多喝水。",
+        "dialogue_constraints": [
+          "不承认口渴，强调起夜",
+          "对晚辈说教反感",
+          "需要被顺着哄"
+        ]
+      }
+    },
+    {
+      "id": "C15",
+      "nickname": "方向盘上的老赵",
+      "signature": "一天十二个小时在路上，饭在车上吃，水不敢多喝。凌晨饭搭子群是我唯一的热闹，说外卖不健康，那你给我找个能停车热饭的地方？",
+      "tags": {
+        "population": ["网约车司机", "长时间在途"],
+        "diet_habits": ["外卖依赖", "饮水不足"],
+        "personality": {
+          "code": "p02",
+          "label": "怀疑辩证"
+        }
+      },
+      "stats": {
+        "health": 47,
+        "trust": 36,
+        "trust_multiplier": 0.75
+      },
+      "problem_points": [
+        {
+          "point_id": "C15-P1",
+          "behavior_id": "D15",
+          "title": "长期依赖外卖，饮食结构单一",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C15-P2",
+          "behavior_id": "D14",
+          "title": "喝水太少、用饮料代替水",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G03",
+      "persona": {
+        "speaking_habits": "司机口吻，边算账边抱怨：“一天十二小时，你给我找地方热饭？”群里凌晨冒泡，讲现实成本，能落地的方案才听。",
+        "scene_context": "一天十二小时在车上，吃饭靠路边快餐和外卖，水不敢多喝。",
+        "dialogue_constraints": [
+          "算时间和成本账",
+          "排斥不现实的建议",
+          "只在凌晨愿意多聊"
+        ]
+      }
+    },
+    {
+      "id": "C16",
+      "nickname": "0糖快乐水",
+      "signature": "买零食只认0糖0脂，热量表字太小懒得看。群里有人说“0蔗糖”不等于没糖？到底谁说得对，有人能给个准话吗？",
+      "tags": {
+        "population": ["白领女性", "体重管理人群"],
+        "diet_habits": ["零糖零脂迷信"],
+        "personality": {
+          "code": "p02",
+          "label": "怀疑辩证"
+        }
+      },
+      "stats": {
+        "health": 64,
+        "trust": 32,
+        "trust_multiplier": 0.75
+      },
+      "problem_points": [
+        {
+          "point_id": "C16-P1",
+          "behavior_id": "D16",
+          "title": "盲目迷信“0糖0脂”食品",
+          "priority": "主要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G04",
+      "persona": {
+        "speaking_habits": "白领理性范儿，爱抠字眼：“0蔗糖和0糖是一回事吗”。群里爱转科普链接，对营销话术有戒心，但容易只看包装正面。",
+        "scene_context": "办公室白领，买零食先看“0糖0脂”大字，成分表嫌字小。",
+        "dialogue_constraints": [
+          "爱抠标签字眼",
+          "对营销有戒心但对正面大字买账",
+          "需要成分表证据"
+        ]
+      }
+    },
+    {
+      "id": "C17",
+      "nickname": "追着喂饭的妈",
+      "signature": "青菜入口三秒必吐，米饭只吃白米饭。我在群里问一句，七大姑八大姨能给我八个偏方，谁来赔我的耐心？",
+      "tags": {
+        "population": ["学龄前儿童家长", "年轻妈妈"],
+        "diet_habits": ["儿童挑食", "零食安抚"],
+        "personality": {
+          "code": "p02",
+          "label": "怀疑辩证"
+        }
+      },
+      "stats": {
+        "health": 61,
+        "trust": 42,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C17-P1",
+          "behavior_id": "D17",
+          "title": "儿童挑食偏食、家长追喂",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C17-P2",
+          "behavior_id": "D13",
+          "title": "零食代替正餐、零食过量",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G05",
+      "persona": {
+        "speaking_habits": "家长群吐槽体，疲惫又较真：“试了三十次，你来喂试试”。群里爱发娃的吃饭视频，对专家话术半信半疑。",
+        "scene_context": "带娃主力，追着喂饭，试过各种专家方法，耐心快耗尽。",
+        "dialogue_constraints": [
+          "用自嘲和吐槽表达焦虑",
+          "对“专家说”半信半疑",
+          "要求给出成功率或案例"
+        ]
+      }
+    },
+    {
+      "id": "C18",
+      "nickname": "微醺气氛组",
+      "signature": "聚会不端杯，总觉得自己像局外人。社团群里一喊聚餐我就发愁，其实不想喝多，谁教我不扫兴的说法？",
+      "tags": {
+        "population": ["大学生", "社交饮酒者"],
+        "diet_habits": ["社交饮酒"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 66,
+        "trust": 48,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C18-P1",
+          "behavior_id": "D18",
+          "title": "饮酒过量、迷信“小酌有益”",
+          "priority": "主要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G01",
+      "persona": {
+        "speaking_habits": "年轻人直白语气：“不是想喝，是不会拒绝”。群里怕扫兴，愿意学话术，听到不扫兴的拒酒方法会认真记。",
+        "scene_context": "社团活跃分子，聚会怕扫兴不敢拒酒，事后又后悔。",
+        "dialogue_constraints": [
+          "怕扫兴、怕被孤立",
+          "愿意学拒酒话术",
+          "聚会前后情绪反差大"
+        ]
+      }
+    },
+    {
+      "id": "C19",
+      "nickname": "一菜吃三顿",
+      "signature": "一盘菜吃三顿怎么了？我们那会儿想吃还吃不上。家里小辈说不健康，那就拿出点真凭实据来。",
+      "tags": {
+        "population": ["老年人", "节俭型长辈"],
+        "diet_habits": ["剩菜反复加热", "重盐"],
+        "personality": {
+          "code": "p02",
+          "label": "怀疑辩证"
+        }
+      },
+      "stats": {
+        "health": 52,
+        "trust": 35,
+        "trust_multiplier": 0.75
+      },
+      "problem_points": [
+        {
+          "point_id": "C19-P1",
+          "behavior_id": "D19",
+          "title": "剩菜反复加热、储存不当",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C19-P2",
+          "behavior_id": "D01",
+          "title": "重盐重口味，盐摄入超标",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G05",
+      "persona": {
+        "speaking_habits": "长辈较真口吻，爱翻旧账：“我们那会儿……”。群里爱晒自己做的菜，不服就讲证据：“你说不健康，依据呢？”",
+        "scene_context": "节俭了一辈子，一顿菜吃几天，最见不得浪费。",
+        "dialogue_constraints": [
+          "对浪费极敏感",
+          "用过去经历证明自己",
+          "先要证据再谈改变"
+        ]
+      }
+    },
+    {
+      "id": "C20",
+      "nickname": "养生堂VIP",
+      "signature": "骨头汤补钙，趁热吃养胃，老祖宗传下来的还能有错？养生群里都这么说，你们年轻人就爱信洋专家。",
+      "tags": {
+        "population": ["中老年人", "养生信息受众"],
+        "diet_habits": ["养生谣言", "全谷物不足"],
+        "personality": {
+          "code": "p03",
+          "label": "倔强难劝"
+        }
+      },
+      "stats": {
+        "health": 54,
+        "trust": 16,
+        "trust_multiplier": 0.5
+      },
+      "problem_points": [
+        {
+          "point_id": "C20-P1",
+          "behavior_id": "D20",
+          "title": "迷信饮食谣言与营销话术",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C20-P2",
+          "behavior_id": "D04",
+          "title": "主食过于精细，全谷物摄入不足",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G04",
+      "persona": {
+        "speaking_habits": "养生转发体，张口就是“专家说”“老祖宗讲的”。群里每天转发养生文章，对官方指南反而怀疑，爱用反问压人。",
+        "scene_context": "退休后迷上养生号，爱在群里转发“专家说”，对官方指南半信半疑。",
+        "dialogue_constraints": [
+          "迷信养生号",
+          "对官方指南和年轻人有逆反",
+          "爱反问压人"
+        ]
+      }
+    },
+    {
+      "id": "C21",
+      "nickname": "汤碗不离手陈爸",
+      "signature": "食堂排骨汤炖得浓，营养总该在汤里吧？肉柴我嚼不动，有嫩豆腐我就换。",
+      "tags": {
+        "population": ["中老年男性", "家庭长辈", "食堂常客"],
+        "diet_habits": ["重汤轻料", "汤底盐分", "白米饭为主"],
+        "personality": {
+          "code": "p02",
+          "label": "怀疑辩证"
+        }
+      },
+      "stats": {
+        "health": 58,
+        "trust": 45,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C21-P1",
+          "behavior_id": "D01",
+          "title": "重汤轻料，汤底盐分偏高",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C21-P2",
+          "behavior_id": "D04",
+          "title": "白米饭为主，全谷物不足",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G00",
+      "persona": {
+        "speaking_habits": "中年长辈口吻，爱用“总该”“不是光图”讲自己的道理；被说服前会追问依据，认可后会说“那下回试试”。",
+        "scene_context": "单位食堂常客，午饭爱点排骨汤配米饭；觉得汤炖得久就有营养，嫌排骨肉柴塞牙。",
+        "dialogue_constraints": [
+          "不直接认错，先问“有依据吗”",
+          "不接受空泛说教，要具体替换方案",
+          "对口感、便利等现实困难要正面回应"
+        ]
+      }
+    },
+    {
+      "id": "C22",
+      "nickname": "一锅出的陈妈",
+      "signature": "白粥配咸菜，没放油就算清淡；一锅煮完少洗碗，胃口一般时就想喝口热的。",
+      "tags": {
+        "population": ["中老年女性", "家庭主厨", "退休长辈"],
+        "diet_habits": ["白粥咸菜", "少油但高盐", "食材单一", "一锅煮"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 61,
+        "trust": 52,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C22-P1",
+          "behavior_id": "D01",
+          "title": "白粥配咸菜，盐分偏高",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C22-P2",
+          "behavior_id": "D04",
+          "title": "白粥为主，全谷物与食材多样不足",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G00",
+      "persona": {
+        "speaking_habits": "温和务实，爱说“省事”“吃着舒服”；被劝会先解释自己的做法，听到简单可行的办法会说“行，我试试”。",
+        "scene_context": "家里掌勺，胃口一般时煮白粥配咸菜；怕麻烦，习惯一锅煮完少洗碗。",
+        "dialogue_constraints": [
+          "不接受复杂菜谱和额外洗锅",
+          "对“清淡”有自己的定义，需要先承接再纠正",
+          "愿意尝试，但要步骤简单"
+        ]
+      }
+    },
+    {
+      "id": "C23",
+      "nickname": "果汁当水果的小陈",
+      "signature": "早八一瓶100%橙汁，水果任务完成。剥橙子太麻烦，苹果洗好倒是能带。",
+      "tags": {
+        "population": ["大学生", "早八通勤", "年轻女性"],
+        "diet_habits": ["果汁替代水果", "赶时间", "水果携带不便"],
+        "personality": {
+          "code": "p01",
+          "label": "听劝直爽"
+        }
+      },
+      "stats": {
+        "health": 66,
+        "trust": 55,
+        "trust_multiplier": 1.0
+      },
+      "problem_points": [
+        {
+          "point_id": "C23-P1",
+          "behavior_id": "D03",
+          "title": "果汁替代完整水果，水果摄入不足",
+          "priority": "主要",
+          "status": "未解决"
+        },
+        {
+          "point_id": "C23-P2",
+          "behavior_id": "D02",
+          "title": "果汁饮料当水喝",
+          "priority": "次要",
+          "status": "未解决"
+        }
+      ],
+      "group_id": "G00",
+      "persona": {
+        "speaking_habits": "学生口语，语速快，爱说“差不多吧”“太麻烦了”；被指出问题会先辩解，再接受方便携带的方案。",
+        "scene_context": "早八赶课，路上买瓶果汁就算完成水果任务；知道家里有橙子，但嫌剥皮黏手、包里没地方。",
+        "dialogue_constraints": [
+          "早八时间紧，方案必须方便携带",
+          "不喜欢剥皮、黏手",
+          "信任“100%果汁”，需要证据说明差异"
+        ]
+      }
+    }
+  ]
+}
