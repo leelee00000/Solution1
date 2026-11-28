@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FoodChat · V4</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f8f5; color: #294437; font: 15px/1.55 system-ui, sans-serif; }
+    header, main { max-width: 1100px; margin: auto; padding: 16px; }
+    header, .toolbar, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+    header h1 { margin: 0 auto 0 0; font-size: 1.45rem; }
+    a { color: #305d45; }
+    h2 { margin: 0; font-size: 1.2rem; }
+    h3 { font-size: 1rem; }
+    p { margin: 8px 0; }
+    main { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 14px; align-items: start; }
+    section, aside { background: white; border: 1px solid #d8e3d9; border-radius: 14px; padding: 16px; }
+    button, select { font: inherit; color: inherit; background: white; border: 1px solid #b9ccbe; border-radius: 8px; padding: 6px 10px; }
+    button:not(:disabled) { cursor: pointer; }
+    button:disabled { opacity: .55; }
+    .primary, button[aria-pressed="true"] { background: #2e5b43; border-color: #2e5b43; color: white; }
+    .toolbar { justify-content: space-between; }
+    .messages { display: grid; gap: 12px; max-height: 56vh; overflow: auto; padding: 12px 4px; }
+    .message { display: grid; justify-items: start; gap: 3px; }
+    .message p, .bubble { margin: 0; text-align: left; padding: 8px 11px; border-radius: 8px; background: #eff4ec; white-space: pre-wrap; }
+    .assistant { justify-items: end; }
+    .assistant p { background: #dcebdc; }
+    .card, details { margin: 8px 0; }
+    .card { padding: 8px; border: 1px solid #d8e3d9; border-radius: 8px; }
+    .muted, small { color: #51675a; }
+    .actions { margin-top: 12px; }
+    summary { cursor: pointer; }
+    #status { min-height: 1.55em; }
+    [hidden] { display: none !important; }
+    @media (max-width: 720px) { main { grid-template-columns: 1fr; } }
+  </style>
+  <script src="v4-data.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>FoodChat · V4</h1>
+    <label for="group">群聊</label>
+    <select id="group" disabled></select>
+    <a href="v4.html">原版数值测试</a>
+  </header>
+  <main>
+    <section aria-labelledby="scene-title">
+      <div class="toolbar"><h2 id="scene-title">正在读取群聊</h2><span id="date" class="muted"></span></div>
+      <div id="messages" class="messages" role="log" aria-label="群聊消息"></div>
+      <div class="actions">
+        <button id="next-message" hidden>下一条消息</button>
+        <button id="play" aria-pressed="false" hidden>自动播放</button>
+        <button id="next-scene" hidden>下一天</button>
+        <button id="restart" hidden>重新开始本群</button>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+    <aside id="panel" hidden>
+      <h2>线索与回应</h2>
+      <p class="muted">点击消息中的线索，解锁卡片后选择回应。</p>
+      <div id="cards"></div>
+      <details id="history" hidden><summary>回看前几天的群聊</summary><div id="past-messages"></div></details>
+      <div id="responses"></div>
+      <div id="people"></div>
+      <p class="muted">剧情和数值来自游戏数据包。</p>
+    </aside>
+  </main>
+</body>
+</html>
