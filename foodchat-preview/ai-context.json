@@ -10,12 +10,14 @@
     "save": "试玩存档位于浏览器本地。"
   },
   "latest_changes": [
+    "精简卡牌名称并复核异常证据；统一卡牌尺寸，使结论标签靠近对应连线。",
     "统一目标卡与证据图标，精简正式群聊的重叠提取路径。",
     "G05 每日最低 6 AP、容量最低 7 AP，全员结算已有可达路线。"
   ],
   "known_issues": [
     "适配增补和科普表述仍待真人与内容审阅。",
-    "手机触屏与非 Chromium 浏览器尚未完成全面回归；正式 Qoder 发布待接手。"
+    "手机触屏与非 Chromium 浏览器尚未完成全面回归；正式 Qoder 发布待接手。",
+    "截图沿用阶段验收版本，可用于核对主要页面结构。"
   ],
   "source": {
     "repository": "https://github.com/leelee00000/FoodChat",
@@ -29,5 +31,5 @@
     "notebook": "screenshots/notebook.png",
     "promotion": "screenshots/promotion.png"
   },
-  "commit": "2b77e4b7dc377801e4c401e56cab7b55b89e8bc3"
+  "commit": "d706bf12881296ac7bb33e3651dd02e13c0ba53c"
 }
