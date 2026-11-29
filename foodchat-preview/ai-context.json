@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "title": "FoodChat",
+  "overview": "逐条阅读群聊，引用线索并连线，发现卡牌、回应成员，积累经验至转正。",
+  "controls": {
+    "entry": "从新手培训开始，完成 G00 后填写工牌并接取已解锁群聊。",
+    "play": "左栏选群；中栏阅读和引用；右栏按人物收集线索，将具有共同图标且属于同一有效路径的线索连起。先选行为卡，再选可选因卡。",
+    "settlement": "阅读当日全部消息后换日。最后一日可结算并返回工作台。",
+    "notebook": "从左栏打开工作笔记。业务记录可查看历史。转正后在工作台重开报告。",
+    "save": "试玩存档位于浏览器本地。"
+  },
+  "latest_changes": [
+    "统一目标卡与证据图标，精简正式群聊的重叠提取路径。",
+    "G05 每日最低 6 AP、容量最低 7 AP，全员结算已有可达路线。"
+  ],
+  "known_issues": [
+    "适配增补和科普表述仍待真人与内容审阅。",
+    "手机触屏与非 Chromium 浏览器尚未完成全面回归；正式 Qoder 发布待接手。"
+  ],
+  "source": {
+    "repository": "https://github.com/leelee00000/FoodChat",
+    "branch": "delivery",
+    "access": "private_repository_permission_required"
+  },
+  "screenshots": {
+    "gameplay": "screenshots/gameplay.png",
+    "evidence_board": "screenshots/evidence-board.png",
+    "settlement": "screenshots/settlement.png",
+    "notebook": "screenshots/notebook.png",
+    "promotion": "screenshots/promotion.png"
+  },
+  "commit": "2b77e4b7dc377801e4c401e56cab7b55b89e8bc3"
+}
