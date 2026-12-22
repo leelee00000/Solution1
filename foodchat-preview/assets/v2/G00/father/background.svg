@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="老爸常去的公共食堂占位场景">
+  <defs>
+    <linearGradient id="ceil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d5849"/>
+      <stop offset="1" stop-color="#626c58"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7c3a7"/>
+      <stop offset="1" stop-color="#a7aa8d"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6e725b"/>
+      <stop offset="1" stop-color="#4e5546"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9d3b4"/>
+      <stop offset="0.7" stop-color="#b6b899"/>
+      <stop offset="1" stop-color="#9ca388"/>
+    </linearGradient>
+    <clipPath id="bigWindow">
+      <rect x="108" y="144" width="782" height="332" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <rect y="0" width="1600" height="84" fill="url(#ceil)"/>
+  <path d="M0 635H1600V900H0Z" fill="url(#ground)"/>
+  <path d="M0 714H1600" stroke="#3f473d" stroke-width="5" opacity=".45"/>
+  <path d="M0 760H1600" stroke="#3f473d" stroke-width="3" opacity=".28"/>
+  <path d="M0 854H1600" stroke="#3f473d" stroke-width="4" opacity=".28"/>
+
+  <!-- ceiling beams and service pipes -->
+  <path d="M0 104H1600V133H0Z" fill="#3e493f"/>
+  <path d="M0 104L146 0H208L80 104Z" fill="#3b463d"/>
+  <path d="M392 104L502 0H548L460 104Z" fill="#3b463d"/>
+  <path d="M836 104L923 0H970L902 104Z" fill="#3b463d"/>
+  <path d="M1290 104L1350 0H1396L1348 104Z" fill="#3b463d"/>
+  <path d="M105 122H1054" stroke="#8f967f" stroke-width="9" opacity=".7"/>
+  <path d="M105 142H1054" stroke="#6e7867" stroke-width="6" opacity=".8"/>
+  <path d="M111 122V166M1190 0V104M1430 0V104" stroke="#3a463d" stroke-width="6"/>
+  <!-- strip light -->
+  <rect x="604" y="119" width="252" height="9" rx="4" fill="#ead9a1" opacity=".9"/>
+
+  <!-- main window -->
+  <rect x="88" y="124" width="822" height="372" rx="13" fill="#3f4a40"/>
+  <g clip-path="url(#bigWindow)">
+    <rect x="108" y="144" width="782" height="332" fill="url(#glass)"/>
+    <circle cx="759" cy="219" r="44" fill="#e3ab62"/>
+    <path d="M98 393Q243 313 417 367T782 327T910 351V486H98Z" fill="#929779"/>
+    <path d="M98 437Q288 371 480 415T910 390V486H98Z" fill="#7d8467"/>
+    <!-- large empty plaza -->
+    <path d="M110 485H902V744H110Z" fill="#8b8d70"/>
+    <path d="M110 485H902V520H110Z" fill="#a6a489" opacity=".7"/>
+    <!-- megastructure assembly -->
+    <path d="M174 423V258L206 229L238 258V423Z" fill="#61705f"/>
+    <path d="M295 422V313L321 285L347 313V422Z" fill="#6c7965"/>
+    <path d="M405 420V224L438 194L471 224V420Z" fill="#556555"/>
+    <path d="M520 422V289L544 269L568 289V422Z" fill="#6d7965"/>
+    <path d="M624 422V235L647 210L670 235V422Z" fill="#4f5f52"/>
+    <path d="M729 424V275L762 243L795 275V424Z" fill="#63705c"/>
+    <!-- skybridge -->
+    <rect x="226" y="306" width="510" height="13" fill="#3f4c42"/>
+    <path d="M291 327V400M429 327V400M608 327V400M765 327V400" stroke="#3f4c42" stroke-width="8"/>
+    <!-- overgrowth on structures -->
+    <path d="M433 197Q465 228 438 254Q476 238 486 269Q483 225 508 207Q473 212 462 181Q455 204 433 197Z" fill="#788d62"/>
+    <circle cx="452" cy="202" r="22" fill="#879a6f"/>
+    <circle cx="695" cy="273" r="18" fill="#889a6f"/>
+    <circle cx="242" cy="273" r="16" fill="#83946b"/>
+    <path d="M748 260Q764 287 744 306Q774 298 789 323Q791 281 813 270Q780 270 778 242Q770 262 748 260Z" fill="#7e9068"/>
+    <!-- maglev / transit ring slice in sky -->
+    <path d="M110 180Q426 103 902 164" stroke="#b7c0a6" stroke-width="6" fill="none" opacity=".8"/>
+    <rect x="521" y="133" width="106" height="18" rx="9" fill="#606f5e"/>
+    <!-- empty birdlike maintenance drones -->
+    <g transform="translate(284 190)">
+      <ellipse rx="17" ry="6" fill="#59685a"/>
+      <path d="M-14 0L-33 -11M14 0L33 -11" stroke="#59685a" stroke-width="4"/>
+    </g>
+    <g transform="translate(336 231) scale(.7)">
+      <ellipse rx="17" ry="6" fill="#59685a"/>
+      <path d="M-14 0L-33 -11M14 0L33 -11" stroke="#59685a" stroke-width="4"/>
+    </g>
+    <!-- dry field crack lines -->
+    <path d="M208 646L257 619L298 628L350 597M509 653L547 620L596 632M706 656L763 620" stroke="#6f755e" stroke-width="4" fill="none" opacity=".55"/>
+  </g>
+  <rect x="492" y="144" width="12" height="332" fill="#3f4a40"/>
+  <rect x="108" y="297" width="782" height="11" fill="#3f4a40"/>
+  <rect x="108" y="144" width="782" height="9" fill="#7b8571" opacity=".4"/>
+
+  <!-- service line and wall panels on right -->
+  <rect x="1038" y="182" width="498" height="445" fill="#748067"/>
+  <rect x="1054" y="198" width="466" height="86" rx="3" fill="#4e5b4e"/>
+  <rect x="1070" y="215" width="131" height="15" rx="7" fill="#b36d48"/>
+  <rect x="1216" y="214" width="52" height="14" rx="7" fill="#b3b895"/>
+  <rect x="1282" y="214" width="73" height="14" rx="7" fill="#8c987d"/>
+  <rect x="1383" y="209" width="115" height="30" rx="15" fill="#c19f5e"/>
+  <rect x="1054" y="302" width="466" height="262" fill="#5d6a59"/>
+  <rect x="1082" y="327" width="406" height="177" rx="12" fill="#8d987e"/>
+  <rect x="1106" y="350" width="122" height="128" rx="7" fill="#404c43"/>
+  <path d="M1124 366H1210V388H1124ZM1124 401H1194V423H1124ZM1124 438H1210V460H1124Z" fill="#7d8e70"/>
+  <rect x="1255" y="350" width="202" height="52" rx="8" fill="#c4b78f"/>
+  <rect x="1269" y="365" width="74" height="9" rx="4" fill="#768568"/>
+  <rect x="1269" y="382" width="130" height="7" rx="3" fill="#8e9b7c"/>
+  <rect x="1255" y="416" width="202" height="61" rx="8" fill="#a6ad90"/>
+  <circle cx="1286" cy="446" r="11" fill="#bd6847"/>
+  <path d="M1314 438H1426V448H1314ZM1314 457H1401V466H1314Z" fill="#7a876d"/>
+  <rect x="1054" y="579" width="466" height="28" fill="#a7ac90"/>
+  <rect x="1067" y="607" width="172" height="82" fill="#65725e"/>
+  <rect x="1258" y="607" width="172" height="82" fill="#65725e"/>
+  <rect x="1470" y="607" width="52" height="82" fill="#5a6756"/>
+
+  <!-- serving window and quirk: automated arm waiting -->
+  <rect x="1056" y="410" width="445" height="54" rx="5" fill="#303c34"/>
+  <path d="M1178 425H1441" stroke="#8f9b80" stroke-width="7"/>
+  <rect x="1279" y="411" width="124" height="20" rx="10" fill="#b96143"/>
+  <g transform="translate(1452 430)">
+    <path d="M0 0L44 -31L79 -49" stroke="#3e4a40" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <circle cx="44" cy="-31" r="14" fill="#3e4a40"/>
+    <circle cx="0" cy="0" r="8" fill="#89967b"/>
+    <path d="M77 -54L104 -50L106 -32L83 -35Z" fill="#5a6757"/>
+  </g>
+
+  <!-- empty tables / benches, mid-ground -->
+  <rect x="1120" y="718" width="360" height="18" rx="8" fill="#b2ad90"/>
+  <rect x="1161" y="736" width="22" height="150" fill="#65725e"/>
+  <rect x="1424" y="736" width="22" height="150" fill="#65725e"/>
+  <rect x="1070" y="794" width="449" height="12" rx="6" fill="#8f957b"/>
+  <rect x="1172" y="806" width="22" height="60" fill="#5e6a57"/>
+  <rect x="1400" y="806" width="22" height="60" fill="#5e6a57"/>
+  <rect x="502" y="710" width="350" height="18" rx="8" fill="#b6af92"/>
+  <rect x="519" y="728" width="20" height="142" fill="#64705d"/>
+  <rect x="813" y="728" width="20" height="142" fill="#64705d"/>
+
+  <!-- ceiling plants spilling from a cultivation trough -->
+  <rect x="1300" y="86" width="238" height="29" rx="10" fill="#5d6955"/>
+  <path d="M1324 115Q1310 163 1331 193Q1339 147 1356 127Q1358 165 1381 183Q1384 139 1405 119Q1401 150 1427 157" fill="#6f845d"/>
+  <circle cx="1330" cy="139" r="12" fill="#7d9265"/>
+  <circle cx="1372" cy="124" r="16" fill="#738860"/>
+  <circle cx="1412" cy="136" r="11" fill="#82996b"/>
+  <path d="M1509 115Q1494 145 1510 166Q1525 140 1532 117" fill="#788d61"/>
+
+  <!-- menu and warm lamps -->
+  <rect x="1295" y="305" width="205" height="43" rx="4" fill="#3f4b42"/>
+  <circle cx="1320" cy="326" r="7" fill="#cd9a57"/>
+  <path d="M1337 322H1455M1337 331H1421" stroke="#a5ae8e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M601 175V231" stroke="#3c463d" stroke-width="5"/>
+  <path d="M565 231Q601 183 637 231Z" fill="#b56543"/>
+  <ellipse cx="601" cy="232" rx="36" ry="8" fill="#654839"/>
+  <path d="M884 175V237" stroke="#3c463d" stroke-width="5"/>
+  <path d="M848 237Q884 188 920 237Z" fill="#b56543"/>
+  <ellipse cx="884" cy="238" rx="36" ry="8" fill="#654839"/>
+
+  <!-- long canteen table foreground -->
+  <rect x="224" y="674" width="730" height="34" rx="15" fill="#a18f70"/>
+  <rect x="252" y="706" width="674" height="143" fill="#605c4c"/>
+  <rect x="288" y="849" width="35" height="51" fill="#45483e"/>
+  <rect x="851" y="849" width="35" height="51" fill="#45483e"/>
+  <rect x="268" y="628" width="210" height="13" rx="6" fill="#c0b897"/>
+  <path d="M300 628L316 613H452L473 628Z" fill="#d1c7a6"/>
+  <rect x="574" y="650" width="176" height="15" rx="7" fill="#c6bc9b"/>
+  <rect x="624" y="637" width="84" height="14" rx="5" fill="#707b63"/>
+  <path d="M711 652Q745 626 782 650" fill="#858d72"/>
+  <path d="M912 668L907 607L943 607L937 668Z" fill="#8a9b7b"/>
+  <path d="M910 626H940" stroke="#617055" stroke-width="4"/>
+  <!-- bench edges -->
+  <rect x="252" y="709" width="674" height="8" fill="#7d755f"/>
+  <!-- empty tray stack visually distinct from scene item -->
+  <g transform="translate(101 605)">
+    <path d="M0 0H136L123 27H13Z" fill="#b26243"/>
+    <path d="M6 9H129" stroke="#ddb885" stroke-width="3" opacity=".55"/>
+  </g>
+  <g transform="translate(118 573) scale(.88)">
+    <path d="M0 0H136L123 27H13Z" fill="#8c9b7c"/>
+    <path d="M6 9H129" stroke="#bcc7a5" stroke-width="3" opacity=".45"/>
+  </g>
+  <!-- floor reflection and shadows -->
+  <ellipse cx="664" cy="800" rx="280" ry="28" fill="#2c372f" opacity=".14"/>
+  <path d="M117 680L630 680L732 900H218Z" fill="#d5b577" opacity=".08"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="排骨汤与米饭改善态占位图">
+  <ellipse cx="222" cy="336" rx="177" ry="18" fill="#2f2c20" opacity=".17"/>
+
+  <path d="M36 222Q46 332 170 339Q302 337 329 222Z" fill="#d8d1ba"/>
+  <path d="M50 242Q62 317 169 324Q280 322 311 244Z" fill="#b8b396"/>
+  <ellipse cx="181" cy="218" rx="148" ry="50" fill="#eee9d8"/>
+  <ellipse cx="181" cy="216" rx="125" ry="37" fill="#8d603e"/>
+  <ellipse cx="181" cy="214" rx="112" ry="30" fill="#9a6b45"/>
+
+  <path d="M82 203Q105 179 149 190Q176 195 183 213Q175 231 142 231Q101 228 82 203Z" fill="#80543a"/>
+  <path d="M105 201Q129 186 154 198Q151 214 126 215Q108 212 105 201Z" fill="#a27a55"/>
+  <path d="M200 199Q227 180 262 194Q268 210 244 223Q215 226 200 199Z" fill="#8a5d3e"/>
+  <path d="M222 198Q239 188 253 199Q246 211 230 212Z" fill="#ae825d"/>
+  <path d="M143 226Q180 212 216 227Q212 245 179 248Q149 241 143 226Z" fill="#754b34"/>
+  <circle cx="251" cy="233" r="7" fill="#7a964f" opacity=".55"/>
+
+  <!-- rice bowl -->
+  <path d="M314 247Q321 316 374 323Q436 318 455 246Z" fill="#ded4be"/>
+  <ellipse cx="384" cy="244" rx="70" ry="17" fill="#f6eedb"/>
+  <ellipse cx="384" cy="242" rx="57" ry="12" fill="#f5efdf"/>
+  <path d="M348 245Q365 256 385 258Q409 256 423 245" stroke="#e1d1b2" stroke-width="5" fill="none" opacity=".7"/>
+
+  <!-- extra side plate: steamed egg / soft tofu -->
+  <ellipse cx="389" cy="326" rx="61" ry="13" fill="#2f2c20" opacity=".11"/>
+  <path d="M326 296Q342 329 387 332Q430 328 447 295Z" fill="#89957c"/>
+  <ellipse cx="387" cy="294" rx="61" ry="19" fill="#a9b09a"/>
+  <ellipse cx="387" cy="292" rx="48" ry="14" fill="#e7d4a7"/>
+  <path d="M355 287Q376 273 403 280Q420 290 408 306Q382 321 355 302Q348 294 355 287Z" fill="#f1dfb1"/>
+  <path d="M369 286Q382 278 395 286Q398 299 383 306Q366 304 369 286Z" fill="#e6b65d"/>
+  <circle cx="386" cy="294" r="11" fill="#f0c972"/>
+  <circle cx="383" cy="291" r="4" fill="#f7dea0"/>
+  <g fill="#6e945f">
+    <path d="M338 291Q352 273 362 291Q357 302 340 303Z"/>
+    <path d="M414 279Q427 261 439 279Q431 292 416 290Z"/>
+  </g>
+  <g fill="#86a56e">
+    <path d="M347 294Q354 281 360 292Q354 300 347 299Z"/>
+  </g>
+
+  <path d="M262 151L345 109" stroke="#8e6242" stroke-width="8" stroke-linecap="round"/>
+  <path d="M269 164L351 126" stroke="#a2744d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M124 145Q138 119 124 95" stroke="#fffdf8" stroke-width="7" stroke-linecap="round" fill="none" opacity=".46"/>
+  <path d="M168 138Q177 112 164 88" stroke="#fffdf8" stroke-width="7" stroke-linecap="round" fill="none" opacity=".4"/>
+</svg>

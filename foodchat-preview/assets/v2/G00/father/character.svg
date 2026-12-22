@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="老爸人物占位图">
+  <ellipse cx="300" cy="850" rx="132" ry="21" fill="#263129" opacity=".18"/>
+
+  <!-- long legs and shoes -->
+  <path d="M233 663L233 824H281L288 664Z" fill="#3f4b43"/>
+  <path d="M316 663L322 824H370L371 663Z" fill="#3f4b43"/>
+  <path d="M211 812Q244 802 284 814L286 847Q242 862 198 844Z" fill="#4c3a2e"/>
+  <path d="M322 813Q360 802 396 815L400 846Q359 861 319 848Z" fill="#4c3a2e"/>
+  <path d="M223 826Q248 820 277 827" stroke="#7f6148" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M330 828Q361 821 391 831" stroke="#7f6148" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M260 693L260 806" stroke="#59675b" stroke-width="5" opacity=".5"/>
+  <path d="M347 692L345 807" stroke="#59675b" stroke-width="5" opacity=".5"/>
+
+  <!-- coat -->
+  <path d="M198 415Q300 350 402 415L438 677Q383 720 300 711Q214 720 162 678Z" fill="#5f6f57"/>
+  <path d="M256 419L300 474L344 419L377 477L300 554L223 477Z" fill="#728268"/>
+  <path d="M263 406L300 482L338 406L343 422L300 505L258 423Z" fill="#e0d2b4"/>
+  <path d="M169 676Q300 726 433 676L425 704Q300 753 177 704Z" fill="#4e5f4d"/>
+  <path d="M300 511V701" stroke="#445541" stroke-width="5" opacity=".8"/>
+  <circle cx="316" cy="554" r="7" fill="#d1b170"/>
+  <circle cx="316" cy="602" r="7" fill="#d1b170"/>
+  <circle cx="316" cy="650" r="7" fill="#d1b170"/>
+  <path d="M231 448L224 523" stroke="#475846" stroke-width="6" fill="none" opacity=".6"/>
+  <path d="M370 449L377 522" stroke="#475846" stroke-width="6" fill="none" opacity=".6"/>
+  <!-- scarf -->
+  <path d="M233 397Q300 441 368 395L379 427Q300 477 223 429Z" fill="#b66343"/>
+  <path d="M352 422L387 436L399 528L361 538L342 450Z" fill="#b66343"/>
+  <path d="M360 487L395 493" stroke="#d3946c" stroke-width="5" opacity=".7"/>
+  <path d="M366 512L395 518" stroke="#d3946c" stroke-width="5" opacity=".55"/>
+
+  <!-- arms behind back -->
+  <path d="M206 430Q156 464 134 566Q124 625 181 689" fill="none" stroke="#5f6f57" stroke-width="65" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M397 430Q448 467 468 569Q477 630 420 688" fill="none" stroke="#5f6f57" stroke-width="65" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M158 588Q146 637 184 681" fill="none" stroke="#4d5f4b" stroke-width="22" stroke-linecap="round" opacity=".6"/>
+  <path d="M452 587Q459 644 421 678" fill="none" stroke="#4d5f4b" stroke-width="22" stroke-linecap="round" opacity=".6"/>
+  <path d="M148 546Q160 505 194 472" stroke="#7f8f73" stroke-width="14" stroke-linecap="round" fill="none" opacity=".65"/>
+
+  <!-- neck -->
+  <path d="M266 347Q300 367 334 347L345 423Q300 450 255 422Z" fill="#e2b08b"/>
+  <path d="M274 359Q300 371 325 359L330 402Q300 418 270 402Z" fill="#cb9576" opacity=".4"/>
+
+  <!-- head -->
+  <circle cx="183" cy="251" r="30" fill="#e6b18c"/>
+  <circle cx="417" cy="251" r="30" fill="#e6b18c"/>
+  <path d="M200 252Q193 125 300 112Q408 126 403 251Q383 190 347 178Q295 138 242 183Q214 209 200 252Z" fill="#5a4b3e"/>
+  <ellipse cx="300" cy="250" rx="107" ry="124" fill="#e7b38f"/>
+  <path d="M211 204Q241 124 308 125Q369 127 394 192Q341 155 292 160Q243 166 211 204Z" fill="#665447"/>
+  <path d="M199 198Q217 153 264 135Q227 174 216 223Z" fill="#796452"/>
+  <path d="M401 196Q386 153 345 132Q376 169 389 226Z" fill="#796452"/>
+  <path d="M215 182Q245 152 285 143" stroke="#96816b" stroke-width="7" stroke-linecap="round" fill="none" opacity=".55"/>
+
+  <!-- brows and glasses -->
+  <path d="M227 215Q251 200 279 214" stroke="#655347" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M324 211Q352 193 375 213" stroke="#655347" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <rect x="211" y="231" width="84" height="56" rx="20" fill="#37433b"/>
+  <rect x="308" y="232" width="84" height="56" rx="20" fill="#37433b"/>
+  <rect x="218" y="238" width="70" height="42" rx="14" fill="#d7d6b8" opacity=".35"/>
+  <rect x="315" y="239" width="70" height="42" rx="14" fill="#d7d6b8" opacity=".35"/>
+  <path d="M294 252Q300 243 310 252" stroke="#37433b" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M207 242L188 235M396 241L414 233" stroke="#37433b" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="253" cy="261" rx="9" ry="11" fill="#2e2724"/>
+  <ellipse cx="352" cy="261" rx="9" ry="11" fill="#2e2724"/>
+  <circle cx="257" cy="257" r="3" fill="#f6e7ce" opacity=".75"/>
+  <circle cx="356" cy="257" r="3" fill="#f6e7ce" opacity=".75"/>
+  <path d="M299 263Q292 295 302 302Q314 305 319 291" fill="#d99f7d"/>
+  <path d="M275 303Q300 315 324 301Q313 324 298 324Q282 323 275 303Z" fill="#6c594b"/>
+  <path d="M282 334Q301 342 326 333" stroke="#9d6149" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <ellipse cx="229" cy="303" rx="20" ry="10" fill="#d88d70" opacity=".2"/>
+  <ellipse cx="372" cy="302" rx="20" ry="10" fill="#d88d70" opacity=".2"/>
+  <path d="M273 339L281 352L293 345" stroke="#8d5340" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- old watch and pocket details -->
+  <path d="M404 576L415 593L405 611" stroke="#d3ad67" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="410" cy="590" r="11" fill="#d3ad67"/>
+  <circle cx="410" cy="590" r="5" fill="#f0dfb6"/>
+  <path d="M246 641L287 641L280 681L250 672Z" fill="#4a5b48"/>
+  <path d="M300 452L315 449" stroke="#ddc58d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="300" cy="455" r="4" fill="#ddc58d"/>
+</svg>

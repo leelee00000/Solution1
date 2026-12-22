@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="橙汁占位图">
+  <ellipse cx="245" cy="337" rx="164" ry="17" fill="#2d3331" opacity=".16"/>
+
+  <!-- juice bottle -->
+  <path d="M120 121Q121 108 136 108H220Q236 109 237 122V147Q251 160 251 180V316Q250 330 235 332H121Q108 330 107 316V182Q107 160 120 148Z" fill="#e0a249"/>
+  <path d="M109 180Q106 164 122 151H236Q250 164 247 180Z" fill="#d68f3e"/>
+  <rect x="144" y="80" width="70" height="34" rx="11" fill="#667952"/>
+  <rect x="138" y="95" width="82" height="18" rx="9" fill="#768a5f"/>
+  <rect x="130" y="203" width="98" height="96" rx="10" fill="#f1e5c8"/>
+  <path d="M149 225Q179 206 214 225Q219 247 201 262Q172 275 148 257Q143 239 149 225Z" fill="#e59b39"/>
+  <path d="M153 225Q181 211 211 226" stroke="#f5b95e" stroke-width="5" fill="none" opacity=".7"/>
+  <path d="M152 263Q178 272 202 262" stroke="#c87d32" stroke-width="5" fill="none" opacity=".55"/>
+  <path d="M130 192Q175 202 227 191" stroke="#f4c77e" stroke-width="5" fill="none" opacity=".55"/>
+  <path d="M137 313Q179 322 217 314" stroke="#b67331" stroke-width="5" fill="none" opacity=".4"/>
+
+  <!-- glass -->
+  <path d="M324 211Q322 307 376 328Q430 305 429 211Z" fill="#d6ddd2" opacity=".72"/>
+  <path d="M342 224Q344 295 378 310Q411 295 414 224Z" fill="#e2a24a"/>
+  <ellipse cx="377" cy="211" rx="53" ry="16" fill="#eae4d3" opacity=".8"/>
+  <ellipse cx="377" cy="213" rx="45" ry="12" fill="#f0cf90" opacity=".8"/>
+  <path d="M397 114Q416 133 424 156" stroke="#98a987" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M386 118Q403 137 410 159" stroke="#b4bea0" stroke-width="7" stroke-linecap="round" fill="none" opacity=".8"/>
+  <path d="M331 228Q335 281 351 301" stroke="#ffffff" stroke-width="6" fill="none" opacity=".35"/>
+
+  <!-- morning tone mark -->
+  <circle cx="291" cy="142" r="34" fill="#cf8b39" opacity=".18"/>
+  <circle cx="291" cy="142" r="22" fill="#dca253" opacity=".55"/>
+  <path d="M269 142Q281 130 313 141Q300 158 275 154Z" fill="#f0d09a" opacity=".8"/>
+</svg>

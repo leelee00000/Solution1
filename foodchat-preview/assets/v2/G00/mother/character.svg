@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="老妈人物占位图">
+  <ellipse cx="300" cy="846" rx="137" ry="23" fill="#263129" opacity=".18"/>
+
+  <!-- legs and shoes -->
+  <path d="M228 722Q224 783 217 812H276Q279 767 285 720Z" fill="#4d5a45"/>
+  <path d="M315 720Q320 766 327 812H386Q376 781 374 720Z" fill="#4d5a45"/>
+  <path d="M205 803Q237 794 281 804L282 839Q230 855 199 838Z" fill="#3b322d"/>
+  <path d="M322 804Q360 794 394 806L397 840Q359 854 320 839Z" fill="#3b322d"/>
+  <path d="M217 819Q243 813 276 820" stroke="#6e5a4c" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M329 820Q360 813 389 822" stroke="#6e5a4c" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <!-- torso -->
+  <path d="M207 402Q300 356 393 402L431 752Q355 792 300 785Q238 792 169 752Z" fill="#e5cfae"/>
+  <path d="M238 441Q300 416 362 441L384 728Q312 752 300 748Q272 752 216 728Z" fill="#b95f3e"/>
+
+  <!-- arms: hands-on-hips silhouette -->
+  <path d="M223 423Q175 451 131 531Q112 565 148 599L226 581" fill="none" stroke="#e5cfae" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M377 423Q424 451 467 528Q490 562 461 595L392 593" fill="none" stroke="#e5cfae" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M131 552Q121 583 157 608L210 601" fill="none" stroke="#efbe9b" stroke-width="43" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M467 549Q480 581 448 605L397 602" fill="none" stroke="#efbe9b" stroke-width="43" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 567Q227 570 242 593Q225 612 200 614Q186 591 206 567Z" fill="#efbe9b"/>
+  <path d="M398 567Q420 569 431 594Q415 613 390 612Q378 589 398 567Z" fill="#efbe9b"/>
+  <path d="M228 469Q167 487 139 547" stroke="#f2dfc0" stroke-width="17" stroke-linecap="round" fill="none" opacity=".7"/>
+  <path d="M375 462Q413 478 442 529" stroke="#f2dfc0" stroke-width="17" stroke-linecap="round" fill="none" opacity=".7"/>
+  <!-- cuffs -->
+  <path d="M130 556Q154 570 178 559" stroke="#d3b38e" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M426 554Q448 568 470 550" stroke="#d3b38e" stroke-width="13" stroke-linecap="round" fill="none"/>
+
+  <!-- apron details -->
+  <path d="M245 440Q300 427 356 440L357 462Q300 449 243 463Z" fill="#9f4a31"/>
+  <path d="M262 451Q270 389 286 350L300 350L300 444Z" fill="#a54c31"/>
+  <path d="M338 451Q330 389 314 350L300 350L300 444Z" fill="#a54c31"/>
+  <path d="M232 648Q300 666 371 645L380 738Q302 770 218 738Z" fill="#a85035"/>
+  <path d="M241 681Q299 695 364 679" stroke="#d7986f" stroke-width="5" fill="none"/>
+  <path d="M306 414V738" stroke="#d68a62" stroke-width="4" opacity=".7"/>
+  <circle cx="300" cy="512" r="6" fill="#e3c28e"/>
+  <circle cx="300" cy="565" r="6" fill="#e3c28e"/>
+  <!-- spoon in pocket -->
+  <path d="M234 622L266 605" stroke="#d6a165" stroke-width="13" stroke-linecap="round"/>
+  <path d="M264 607Q285 586 299 600Q312 624 289 634Q268 637 264 607Z" fill="#d6a165"/>
+  <circle cx="282" cy="610" r="7" fill="#b88654"/>
+
+  <!-- neck -->
+  <path d="M271 356Q300 380 330 356L341 428Q300 447 257 428Z" fill="#eab28f"/>
+  <path d="M278 367Q300 381 323 367L328 410Q300 423 272 409Z" fill="#d99e7e" opacity=".4"/>
+
+  <!-- head -->
+  <circle cx="179" cy="258" r="31" fill="#eab38e"/>
+  <circle cx="422" cy="258" r="31" fill="#eab38e"/>
+  <ellipse cx="300" cy="251" rx="113" ry="126" fill="#efbf9c"/>
+  <path d="M185 255Q180 124 300 117Q421 123 415 253Q397 190 351 170Q297 149 246 178Q203 203 185 255Z" fill="#40312b"/>
+  <circle cx="298" cy="80" r="62" fill="#40312b"/>
+  <path d="M230 73Q250 36 292 30Q323 25 349 48Q303 42 276 60Q254 73 230 73Z" fill="#594039"/>
+  <path d="M181 249Q148 222 199 190Q197 226 192 274Z" fill="#40312b"/>
+  <path d="M419 248Q449 222 401 190Q403 227 407 271Z" fill="#40312b"/>
+  <path d="M207 242Q232 192 283 169Q265 206 259 255Z" fill="#503b33" opacity=".5"/>
+  <path d="M244 217Q274 187 321 185" stroke="#5a4238" stroke-width="8" stroke-linecap="round" fill="none" opacity=".7"/>
+
+  <!-- eyes, brows, nose, mouth -->
+  <path d="M228 228Q249 213 273 224" stroke="#4a342d" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M330 224Q353 211 373 225" stroke="#4a342d" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <ellipse cx="251" cy="258" rx="10" ry="13" fill="#302724"/>
+  <ellipse cx="350" cy="257" rx="10" ry="13" fill="#302724"/>
+  <circle cx="255" cy="253" r="3" fill="#f7ead6" opacity=".8"/>
+  <circle cx="354" cy="252" r="3" fill="#f7ead6" opacity=".8"/>
+  <path d="M300 267Q294 300 306 304Q316 307 323 294" fill="#e0a582"/>
+  <path d="M311 282Q319 289 327 283" stroke="#c28769" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M268 322Q291 338 318 330Q334 325 345 314Q323 350 281 344Q265 340 254 328Z" fill="#a64e3e"/>
+  <path d="M268 331Q299 344 332 329" stroke="#f1c7a6" stroke-width="4" stroke-linecap="round" fill="none" opacity=".55"/>
+  <ellipse cx="219" cy="302" rx="24" ry="13" fill="#e28d73" opacity=".28"/>
+  <ellipse cx="382" cy="300" rx="24" ry="13" fill="#e28d73" opacity=".28"/>
+  <!-- little freckles -->
+  <circle cx="227" cy="287" r="3" fill="#c98666" opacity=".5"/>
+  <circle cx="237" cy="295" r="2.5" fill="#c98666" opacity=".5"/>
+  <circle cx="365" cy="292" r="3" fill="#c98666" opacity=".5"/>
+  <circle cx="379" cy="285" r="2.5" fill="#c98666" opacity=".5"/>
+
+  <!-- tech-green care pin -->
+  <circle cx="359" cy="476" r="8" fill="#708666"/>
+  <circle cx="359" cy="476" r="3" fill="#d8c28f"/>
+  <path d="M211 500Q194 534 199 569" stroke="#d08b65" stroke-width="6" fill="none" opacity=".45"/>
+  <path d="M386 621Q378 663 386 697" stroke="#d08b65" stroke-width="6" fill="none" opacity=".35"/>
+</svg>

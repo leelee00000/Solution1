@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="排骨汤与米饭占位图">
+  <ellipse cx="229" cy="336" rx="172" ry="18" fill="#2f2c20" opacity=".17"/>
+
+  <!-- bowl of rib soup -->
+  <path d="M48 222Q58 332 202 339Q354 337 381 222Z" fill="#d8d1ba"/>
+  <path d="M62 242Q74 317 201 324Q332 322 363 244Z" fill="#b8b396"/>
+  <ellipse cx="213" cy="218" rx="164" ry="51" fill="#eee9d8"/>
+  <ellipse cx="213" cy="216" rx="139" ry="37" fill="#8d603e"/>
+  <ellipse cx="213" cy="214" rx="124" ry="31" fill="#9a6b45"/>
+
+  <!-- ribs and broth solids -->
+  <path d="M108 204Q130 180 180 189Q208 193 216 212Q207 231 174 232Q129 229 108 204Z" fill="#80543a"/>
+  <path d="M131 201Q154 185 185 198Q182 214 155 216Q132 213 131 201Z" fill="#a27a55"/>
+  <path d="M231 198Q263 178 302 193Q308 210 281 223Q247 227 231 198Z" fill="#8a5d3e"/>
+  <path d="M253 197Q272 187 289 198Q282 211 261 212Z" fill="#ae825d"/>
+  <path d="M177 227Q215 213 251 228Q247 247 211 250Q181 243 177 227Z" fill="#754b34"/>
+  <path d="M197 224Q214 216 231 224Q227 236 211 238Q196 233 197 224Z" fill="#9d7354"/>
+  <circle cx="143" cy="242" r="9" fill="#d2a55f" opacity=".85"/>
+  <circle cx="264" cy="238" r="7" fill="#7a964f" opacity=".55"/>
+  <circle cx="291" cy="211" r="8" fill="#c79f58" opacity=".8"/>
+  <path d="M90 202Q97 234 121 253Q93 244 79 214Z" fill="#c5b28f" opacity=".6"/>
+  <path d="M346 199Q335 234 305 254Q340 243 358 217Z" fill="#bda882" opacity=".5"/>
+
+  <!-- rice bowl -->
+  <path d="M359 247Q366 316 414 323Q454 319 465 246Z" fill="#ded4be"/>
+  <ellipse cx="411" cy="244" rx="51" ry="17" fill="#f6eedb"/>
+  <ellipse cx="411" cy="242" rx="40" ry="12" fill="#f5efdf"/>
+  <path d="M385 244Q396 253 410 255Q429 252 437 244" stroke="#e1d1b2" stroke-width="5" fill="none" opacity=".7"/>
+  <circle cx="406" cy="238" r="3" fill="#e9dcbe"/>
+  <circle cx="423" cy="245" r="3" fill="#e9dcbe"/>
+
+  <!-- chopsticks and steam -->
+  <path d="M306 151L398 111" stroke="#8e6242" stroke-width="8" stroke-linecap="round"/>
+  <path d="M314 164L405 128" stroke="#a2744d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M163 144Q177 118 163 94" stroke="#fffdf8" stroke-width="8" stroke-linecap="round" fill="none" opacity=".52"/>
+  <path d="M208 137Q217 111 204 87" stroke="#fffdf8" stroke-width="7" stroke-linecap="round" fill="none" opacity=".42"/>
+  <path d="M253 143Q267 116 254 92" stroke="#fffdf8" stroke-width="7" stroke-linecap="round" fill="none" opacity=".46"/>
+</svg>

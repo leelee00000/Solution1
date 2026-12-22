@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="女儿人物占位图">
+  <ellipse cx="300" cy="850" rx="137" ry="22" fill="#263129" opacity=".18"/>
+
+  <!-- backpack -->
+  <path d="M385 398Q504 409 511 615Q511 692 460 725L388 691Z" fill="#a6553e"/>
+  <path d="M419 434Q483 459 481 596Q477 661 446 683L418 660Z" fill="#bd694b"/>
+  <circle cx="462" cy="527" r="18" fill="#e4c89b"/>
+  <circle cx="462" cy="527" r="7" fill="#6d7e60"/>
+  <circle cx="447" cy="585" r="8" fill="#d6b27a"/>
+  <path d="M431 634Q465 642 476 612" stroke="#8e4633" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- legs -->
+  <path d="M242 690L235 815H281L286 692Z" fill="#526c70"/>
+  <path d="M314 692L327 815H373L360 688Z" fill="#526c70"/>
+  <path d="M231 805Q259 794 286 807L285 842Q251 856 213 838Z" fill="#d8c6a6"/>
+  <path d="M322 807Q355 794 377 808L393 839Q359 858 316 843Z" fill="#d8c6a6"/>
+  <path d="M218 824Q248 818 280 825" stroke="#8e8069" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M324 824Q356 819 386 828" stroke="#8e8069" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M262 707L257 790" stroke="#6d8587" stroke-width="6" opacity=".55"/>
+
+  <!-- oversized hoodie -->
+  <path d="M209 396Q300 345 395 399L437 716Q351 761 300 755Q243 762 161 716Z" fill="#d5a149"/>
+  <path d="M232 402Q300 371 368 401L386 521Q357 566 300 569Q241 566 215 521Z" fill="#ddae56"/>
+  <path d="M172 716Q300 763 432 714L423 743Q300 776 179 743Z" fill="#b9873b"/>
+  <path d="M218 406Q300 445 383 405" stroke="#f0c46e" stroke-width="12" fill="none" opacity=".6"/>
+  <path d="M233 574L232 633" stroke="#8e6b35" stroke-width="8" stroke-linecap="round"/>
+  <path d="M367 575L371 633" stroke="#8e6b35" stroke-width="8" stroke-linecap="round"/>
+  <path d="M203 602Q300 642 399 601L393 652Q300 681 209 651Z" fill="#bd8f40"/>
+  <path d="M223 615H377" stroke="#aa7c34" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  <path d="M255 390Q301 360 349 391L380 462Q323 489 296 482Q255 483 218 458Z" fill="#b77f34"/>
+  <path d="M253 399Q300 415 349 399" stroke="#e0b25d" stroke-width="8" fill="none" opacity=".65"/>
+
+  <!-- arms and hands -->
+  <path d="M203 429Q156 471 155 582L173 614L211 586L196 513" fill="none" stroke="#d5a149" stroke-width="65" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M397 429Q447 469 448 581L454 682L393 682L397 562" fill="none" stroke="#d5a149" stroke-width="65" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180 595Q202 599 209 618Q194 637 168 634Q164 610 180 595Z" fill="#efbb95"/>
+  <path d="M416 632Q440 620 455 638Q452 662 423 670Q402 656 416 632Z" fill="#efbb95"/>
+  <!-- phone in right hand -->
+  <rect x="414" y="637" width="51" height="87" rx="9" fill="#273c35" transform="rotate(-8 414 637)"/>
+  <rect x="421" y="646" width="37" height="63" rx="4" fill="#c7d5b6" transform="rotate(-8 421 646)"/>
+  <path d="M430 658L447 655M431 669L445 666" stroke="#6f8a72" stroke-width="4" stroke-linecap="round" transform="rotate(-8 421 646)"/>
+  <path d="M408 653Q396 668 404 690" stroke="#efbb95" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <!-- hoodie cuff -->
+  <path d="M412 682Q438 675 456 687" stroke="#b98439" stroke-width="18" stroke-linecap="round" fill="none"/>
+
+  <!-- neck -->
+  <path d="M272 348Q300 369 328 347L341 409Q300 430 258 408Z" fill="#e8b38f"/>
+  <path d="M279 357Q300 368 320 357L326 393Q300 405 270 393Z" fill="#c98b6c" opacity=".35"/>
+
+  <!-- head and hair -->
+  <circle cx="187" cy="249" r="33" fill="#e8b18d"/>
+  <circle cx="413" cy="249" r="33" fill="#e8b18d"/>
+  <ellipse cx="300" cy="239" rx="110" ry="122" fill="#edbb94"/>
+  <path d="M190 249Q178 124 299 111Q422 122 411 250Q395 179 342 162Q283 144 230 180Q205 200 190 249Z" fill="#3d3330"/>
+  <path d="M188 234Q162 196 182 158Q207 171 213 203Z" fill="#3d3330"/>
+  <path d="M410 235Q436 195 416 158Q394 171 386 204Z" fill="#3d3330"/>
+  <path d="M207 172Q246 118 307 116Q355 117 384 152Q341 136 297 144Q245 151 207 172Z" fill="#4e3d38"/>
+  <path d="M204 183Q178 226 187 287Q198 248 222 224Z" fill="#3d3330"/>
+  <path d="M396 182Q423 224 414 289Q403 250 380 224Z" fill="#3d3330"/>
+  <path d="M233 198Q273 173 316 178Q361 183 384 211Q335 188 294 195Q263 201 233 198Z" fill="#5e4740" opacity=".65"/>
+  <!-- hair clip -->
+  <path d="M367 162L400 155L405 177L370 184Z" fill="#b2573d"/>
+  <circle cx="381" cy="170" r="5" fill="#e1c084"/>
+
+  <!-- headphones -->
+  <path d="M181 212Q188 94 300 91Q414 95 420 212" fill="none" stroke="#4c625d" stroke-width="22" stroke-linecap="round"/>
+  <path d="M183 212Q190 96 300 93Q412 97 418 212" fill="none" stroke="#71837a" stroke-width="8" stroke-linecap="round" opacity=".6"/>
+  <rect x="146" y="199" width="59" height="95" rx="28" fill="#344b46"/>
+  <rect x="175" y="203" width="34" height="85" rx="17" fill="#5e756c"/>
+  <rect x="395" y="199" width="59" height="95" rx="28" fill="#344b46"/>
+  <rect x="391" y="203" width="34" height="85" rx="17" fill="#5e756c"/>
+
+  <!-- face -->
+  <path d="M239 207Q259 194 281 205" stroke="#3f302d" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M320 204Q343 191 364 205" stroke="#3f302d" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <ellipse cx="258" cy="246" rx="11" ry="15" fill="#2b2625"/>
+  <ellipse cx="345" cy="245" rx="11" ry="15" fill="#2b2625"/>
+  <circle cx="262" cy="240" r="4" fill="#f8ead4" opacity=".85"/>
+  <circle cx="349" cy="239" r="4" fill="#f8ead4" opacity=".85"/>
+  <path d="M303 254Q297 290 308 296Q318 299 323 286" fill="#dda581"/>
+  <path d="M318 274Q325 280 332 274" stroke="#bd7e60" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M277 310Q301 326 321 310Q311 336 296 334Q283 331 277 310Z" fill="#a75343"/>
+  <path d="M276 316Q300 326 322 314" stroke="#f3c9aa" stroke-width="4" stroke-linecap="round" fill="none" opacity=".6"/>
+  <ellipse cx="228" cy="285" rx="23" ry="11" fill="#e28b70" opacity=".28"/>
+  <ellipse cx="370" cy="284" rx="23" ry="11" fill="#e28b70" opacity=".28"/>
+  <circle cx="234" cy="273" r="2.5" fill="#c98164" opacity=".6"/>
+  <circle cx="224" cy="279" r="2" fill="#c98164" opacity=".6"/>
+  <circle cx="375" cy="271" r="2.5" fill="#c98164" opacity=".6"/>
+  <circle cx="384" cy="278" r="2" fill="#c98164" opacity=".6"/>
+  <!-- earring -->
+  <circle cx="412" cy="286" r="8" fill="#d4a75d"/>
+  <circle cx="412" cy="286" r="3" fill="#f0dfb4"/>
+</svg>

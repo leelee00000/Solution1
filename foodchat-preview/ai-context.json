@@ -1,35 +1,36 @@
 {
-  "version": "1.0",
-  "title": "FoodChat",
-  "overview": "逐条阅读群聊，引用线索并连线，发现卡牌、回应成员，积累经验至转正。",
+  "version": "2.0",
+  "title": "FoodChat · 我的人类观察簿",
+  "overview": "K-07 通过群聊、生活场景调查和饮食咨询观察人类，收集人物与食物鸟拟态。当前正式版包含 G00 与 G01 两个生活频道。",
   "controls": {
-    "entry": "从新手培训开始，完成 G00 后填写工牌并接取已解锁群聊。",
-    "play": "左栏选群；中栏阅读和引用；右栏按人物收集线索，将具有共同图标且属于同一有效路径的线索连起。先选行为卡，再选可选因卡。",
-    "settlement": "阅读当日全部消息后换日。最后一日可结算并返回工作台。",
-    "notebook": "从左栏打开工作笔记。业务记录可查看历史。转正后在工作台重开报告。",
-    "save": "试玩存档位于浏览器本地。"
+    "entry": "打开固定网址即为 V2 首页；可继续观察、重新开始当前群聊、选择群聊、查看玩法指南和设置，也可从已有存档打开人类图鉴与 K-07 换装。",
+    "chat": "左侧阅读当前群聊；照片线索或高亮短语可拖入右侧场景，也可先点击线索再点击放入场景。",
+    "investigate": "点击场景中显现的调查物品阅读科普知识；三件调查完成后，人物旁出现可拖入群聊输入框的感叹号咨询线索。",
+    "consult": "补全饮食口诀并判断后发送建议；人物的积极意愿与最后一天的实际改善分开记录。",
+    "growth": "最后一天确认实际改善后可收藏人物、领取食物鸟拟态；累计两位收藏解锁下课干饭小分队（G01）。",
+    "save": "观察进度保存在浏览器本地；重玩保留永久收藏与赠礼。"
   },
   "latest_changes": [
-    "精简卡牌名称并复核异常证据；统一卡牌尺寸，使结论标签靠近对应连线。",
-    "统一目标卡与证据图标，精简正式群聊的重叠提取路径。",
-    "G05 每日最低 6 AP、容量最低 7 AP，全员结算已有可达路线。"
+    "固定预览根入口已从旧版迁移到 V2 首页；G00（四日）与 G01（七日）可从同一首页进入。",
+    "K-07 最终设计为食物鸟拟态，包含原生鸟与七种食材鸟皮肤。",
+    "G00/G01 的科普调查与咨询、首页/指南/设置、图鉴/赠礼/换装、键盘焦点与移动端兜底均已接入。"
   ],
   "known_issues": [
-    "适配增补和科普表述仍待真人与内容审阅。",
-    "手机触屏与非 Chromium 浏览器尚未完成全面回归；正式 Qoder 发布待接手。",
-    "截图沿用阶段验收版本，可用于核对主要页面结构。"
+    "G01 场景仍为候选占位美术，新增调查与咨询文案待团队和专业审校。",
+    "真实玩家体验尚未验证；自动化测试不代表学习效果。",
+    "正式版仅包含 G00/G01，G02–G05 未加入。"
   ],
   "source": {
     "repository": "https://github.com/leelee00000/FoodChat",
-    "branch": "delivery",
+    "branch": "preview",
     "access": "private_repository_permission_required"
   },
   "screenshots": {
-    "gameplay": "screenshots/gameplay.png",
-    "evidence_board": "screenshots/evidence-board.png",
-    "settlement": "screenshots/settlement.png",
-    "notebook": "screenshots/notebook.png",
-    "promotion": "screenshots/promotion.png"
+    "home": "screenshots/home.png",
+    "g00_dialogue": "screenshots/g00-dialogue.png",
+    "investigation": "screenshots/investigation.png",
+    "g01_scene": "screenshots/g01-scene.png",
+    "k07_skins": "screenshots/k07-skins.png"
   },
-  "commit": "d706bf12881296ac7bb33e3651dd02e13c0ba53c"
+  "commit": "0f533288368d81f986f2b7063fd7bf708ff179d9"
 }

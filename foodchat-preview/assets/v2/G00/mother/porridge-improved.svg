@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="白粥与咸菜改善态占位图">
+  <ellipse cx="222" cy="334" rx="179" ry="18" fill="#3c2b21" opacity=".16"/>
+
+  <path d="M77 232L213 179" stroke="#a76c45" stroke-width="9" stroke-linecap="round"/>
+  <path d="M85 247L224 197" stroke="#b77b50" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- porridge bowl, smaller portion now balanced by a side plate -->
+  <path d="M44 233Q54 341 177 343Q304 342 330 234Z" fill="#e8d7b7"/>
+  <path d="M55 250Q62 329 180 331Q298 330 315 252Z" fill="#d4bf9a"/>
+  <ellipse cx="187" cy="226" rx="147" ry="51" fill="#f4ead4"/>
+  <ellipse cx="187" cy="223" rx="121" ry="37" fill="#f8f0dc"/>
+  <ellipse cx="187" cy="219" rx="111" ry="30" fill="#efe2c7"/>
+  <path d="M73 238Q97 270 133 285Q83 275 62 246Z" fill="#f6ecd5"/>
+  <path d="M287 238Q271 272 226 290Q282 279 304 248Z" fill="#cfb890"/>
+  <circle cx="145" cy="211" r="4" fill="#a9a370" opacity=".5"/>
+  <circle cx="183" cy="222" r="3.5" fill="#a9a370" opacity=".5"/>
+  <circle cx="237" cy="211" r="4" fill="#a9a370" opacity=".5"/>
+
+  <!-- side plate: egg + tofu + greens -->
+  <ellipse cx="380" cy="314" rx="89" ry="20" fill="#3c2b21" opacity=".12"/>
+  <path d="M300 284Q316 325 382 331Q445 326 463 284Z" fill="#7a8a6d"/>
+  <ellipse cx="381" cy="281" rx="83" ry="25" fill="#a5af8e"/>
+  <ellipse cx="381" cy="278" rx="67" ry="18" fill="#9aa785"/>
+
+  <path d="M330 264Q349 244 383 251Q406 260 402 285Q377 302 345 287Q329 280 330 264Z" fill="#f4e7c7"/>
+  <path d="M351 258Q371 251 387 263Q395 277 379 286Q357 291 346 275Q342 264 351 258Z" fill="#dfbe78"/>
+
+  <path d="M402 252Q430 239 449 253Q448 274 430 284Q408 281 397 270Z" fill="#f7efdd"/>
+  <path d="M408 255Q427 247 442 255" stroke="#e8d6b2" stroke-width="6" fill="none" opacity=".8"/>
+  <path d="M408 267Q422 273 438 263" stroke="#e6d1aa" stroke-width="5" fill="none" opacity=".8"/>
+
+  <g fill="#6e945f">
+    <path d="M311 267Q325 241 338 261Q334 277 316 281Z"/>
+    <path d="M331 255Q343 230 355 251Q350 266 337 272Z"/>
+    <path d="M348 280Q364 263 376 281Q363 293 347 290Z"/>
+  </g>
+  <g fill="#84a66d">
+    <path d="M322 273Q331 258 340 271Q335 282 323 282Z"/>
+    <path d="M372 248Q383 233 389 250Q382 259 372 259Z"/>
+  </g>
+
+  <path d="M303 285Q374 316 462 283" stroke="#596953" stroke-width="4" fill="none" opacity=".55"/>
+  <path d="M155 157Q166 129 151 102" stroke="#fffefe" stroke-width="7" stroke-linecap="round" fill="none" opacity=".45"/>
+  <circle cx="230" cy="237" r="4" fill="#a9a370" opacity=".4"/>
+</svg>

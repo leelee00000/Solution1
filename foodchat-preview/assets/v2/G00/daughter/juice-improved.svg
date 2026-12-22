@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="橙汁改善态占位图">
+  <ellipse cx="243" cy="337" rx="171" ry="17" fill="#2d3331" opacity=".16"/>
+
+  <!-- smaller juice glass -->
+  <path d="M107 211Q105 307 159 328Q213 305 212 211Z" fill="#d6ddd2" opacity=".72"/>
+  <path d="M125 224Q127 295 161 310Q194 295 197 224Z" fill="#e2a24a"/>
+  <ellipse cx="159" cy="211" rx="53" ry="16" fill="#eae4d3" opacity=".8"/>
+  <ellipse cx="159" cy="213" rx="45" ry="12" fill="#f0cf90" opacity=".8"/>
+  <path d="M114 228Q118 281 134 301" stroke="#ffffff" stroke-width="6" fill="none" opacity=".35"/>
+
+  <!-- whole fruit -->
+  <circle cx="300" cy="259" r="76" fill="#e19a3e"/>
+  <path d="M299 183Q314 147 351 148Q341 180 304 198Z" fill="#6f8e59"/>
+  <path d="M305 188Q324 163 345 160" stroke="#9bb27e" stroke-width="5" fill="none" opacity=".65"/>
+  <path d="M284 247Q301 237 322 244Q321 265 305 276Q287 270 284 247Z" fill="#f0b454" opacity=".6"/>
+  <circle cx="318" cy="286" r="4" fill="#cb7f32" opacity=".55"/>
+  <circle cx="277" cy="280" r="3" fill="#cb7f32" opacity=".45"/>
+  <circle cx="334" cy="245" r="3" fill="#cb7f32" opacity=".4"/>
+  <circle cx="335" cy="205" r="6" fill="#cf8935"/>
+
+  <!-- small whole fruit in a paper wrap -->
+  <path d="M333 298Q339 279 362 282Q388 285 391 310Q390 333 364 339Q339 333 333 298Z" fill="#e6a244"/>
+  <path d="M354 279L372 277L367 288L352 288Z" fill="#728e5e"/>
+  <path d="M322 322Q363 334 407 317Q391 343 352 344Q332 341 322 322Z" fill="#bba47c" opacity=".8"/>
+  <path d="M349 390" stroke="none" fill="none"/>
+
+  <!-- morning tone mark -->
+  <circle cx="249" cy="132" r="30" fill="#cf8b39" opacity=".17"/>
+  <circle cx="249" cy="132" r="19" fill="#dca253" opacity=".48"/>
+  <path d="M230 132Q241 121 268 131Q258 146 236 142Z" fill="#f0d09a" opacity=".75"/>
+</svg>
