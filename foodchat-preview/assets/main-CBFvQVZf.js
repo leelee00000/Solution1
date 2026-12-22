@@ -60,8 +60,8 @@ import{c as e,i as t,m as n,n as r,o as i,p as a,r as o,t as s,u as c}from"./val
       ${l?Q():``}
     </div>
   </article>`:``}function lt(e,t){let n=e.messages.slice(),r=n[0];if(!r||r.kind!==`photo`||!I(t,r.messageId).length)return n;if(n.findIndex((e,t)=>t>0&&e.speakerId===r.speakerId&&e.kind!==`photo`)===1){let[e]=n.splice(0,1);n.splice(1,0,e)}return n}function ut(e){let{group:t,progress:n,pendingConsultation:r}=e,i=t.characters.filter(e=>A(e,n)),a=r&&i.find(e=>e.characterId===r),o=a&&T(a.characterId),s=e.consultationChoice,c=o&&s===o.correct,l=c&&a&&E(a.characterId);return n.unlockedDays>=t.days.length?``:`<div class="d4-consult">
-    ${o?`<section class="d4-context" aria-label="少了半句">
-      <div class="d4-context-heading"><strong>K-07 · 少了半句</strong><button type="button" data-action="cancel-consultation">取消</button></div>
+    ${o?`<section class="d4-context" aria-label="饮食判断">
+      <div class="d4-context-heading"><strong>K-07</strong><button type="button" data-action="cancel-consultation">取消</button></div>
       <p>${X(o.science)}</p><strong>${X(o.prompt)}</strong>
       ${c?`<p role="status">${X(o.explanation)}</p><p class="d4-context-limit">${X(o.limitations)}</p><details><summary>知识依据</summary>${o.sources.map(e=>{let t=e.lastIndexOf(` https://`);return`<p><a href="${X(e.slice(t+1))}" target="_blank" rel="noopener noreferrer">${X(e.slice(0,t))}</a></p>`}).join(``)}</details>`:o.options.map((e,t)=>`<button type="button" class="d4-context-option" data-action="context-option" data-choice="${t}" data-focus-key="context-option-${t}">${X(e.text)}</button>`).join(``)}
       ${!c&&s!==void 0?`<p class="d4-context-feedback" role="status">${X(o.options[s]?.feedback??``)}</p>`:``}
