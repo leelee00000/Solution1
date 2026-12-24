@@ -6,11 +6,34 @@
   <meta name="theme-color" content="#faf3e7">
   <title>FoodChat · 我的人类观察簿</title>
   <link rel="icon" href="./favicon-v2.svg">
-  <script type="module" crossorigin src="./assets/validate-CbNbRpPM.js"></script>
-  <script type="module" crossorigin src="./assets/main-abd256615d.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-DdQG5Vua.css">
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #faf3e7; color: #0e4741; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .boot-fallback { box-sizing: border-box; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 28px; text-align: center; }
+    .boot-fallback strong { font-size: 30px; letter-spacing: -.03em; }
+    .boot-fallback p { margin: 0; max-width: 300px; line-height: 1.6; font-size: 16px; }
+    .boot-fallback button { border: 0; border-radius: 999px; padding: 12px 24px; background: #087a6e; color: #faf3e7; font: inherit; font-weight: 700; }
+  </style>
+  <script type="module" crossorigin src="./assets/validate-oCVHOv_N.js"></script>
+  <script type="module" crossorigin src="./assets/main-HbRdG3fz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-Da88MS1u.css">
 </head>
 <body>
   <div id="app-d4" data-entry="home"></div>
+  <noscript><div class="boot-fallback" role="status"><strong>FoodChat</strong><p>请启用 JavaScript 后刷新页面，才能打开观察簿。</p></div></noscript>
+  <script>
+    (function () {
+      var root = document.getElementById('app-d4');
+      function show(message) {
+        if (window.__foodchatBooted || !root) return;
+        root.innerHTML = '<div class="boot-fallback" role="status"><strong>FoodChat</strong><p>' + message + '</p><button type="button" onclick="window.location.reload()">刷新页面</button></div>';
+      }
+      window.__foodchatBootFallback = show;
+      window.setTimeout(function () { show('正在加载观察簿…'); }, 1200);
+      window.setTimeout(function () { show('加载时间有点长。请检查网络，或刷新后重试。'); }, 12000);
+      window.addEventListener('error', function () { show('页面资源没有加载成功，请刷新后重试。'); }, true);
+    })();
+  </script>
+  <script nomodule>window.__foodchatBootFallback && window.__foodchatBootFallback('当前浏览器版本较旧，请换用手机自带浏览器或更新系统后访问。');</script>
 </body>
 </html>
